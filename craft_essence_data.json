@@ -97243,5 +97243,42 @@
         "detail": "クエストクリア時に得られる魔術礼装EXPを50増やす"
       }
     ]
+  },
+  {
+    "id": 9409790,
+    "collection_no": 2722,
+    "name": "容赦なく完全に",
+    "original_name": "容赦なく完全に",
+    "type": "servantEquip",
+    "flag": "svtEquipManaExchange",
+    "rarity": 5,
+    "cost": 12,
+    "assets": {
+      "chara_graph": {
+        "9409790": "https://static.atlasacademy.io/JP/CharaGraph/9409790/9409790a.png"
+      },
+      "faces": {
+        "9409790": "https://static.atlasacademy.io/JP/Faces/f_94097900.png"
+      },
+      "equip_face": {
+        "9409790": "https://static.atlasacademy.io/JP/EquipFaces/f_94097900.png"
+      }
+    },
+    "atk_max": 2000,
+    "hp_max": 0,
+    "skills": [
+      {
+        "id": 995503,
+        "name": "容赦なく完全に",
+        "original_name": "容赦なく完全に",
+        "detail": "クエストクリア時に得られる〔バーサーカー〕クラスの絆を4%増やす"
+      },
+      {
+        "id": 995504,
+        "name": "容赦なく完全に",
+        "original_name": "容赦なく完全に",
+        "detail": "クエストクリア時に得られる〔バーサーカー〕クラスの絆を20%増やす[最大解放]"
+      }
+    ]
   }
 ]
