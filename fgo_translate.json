@@ -50481,7 +50481,7 @@
       "jp": "自身にガッツ状態を付与(1回・3ターン・他のガッツ状態と重複可能)＆高確率で発動するガッツ状態を付与(3ターン・他の確率発動でないガッツ状態と重複可能▲)＆「ガッツ発動時に味方全体▲の宝具威力をアップ(5ターン)する状態」を付与(3ターン)＆「被ダメージ時に自身のクリティカル威力をアップ(5ターン)する状態」を付与(3ターン)▲＆ターゲット集中状態を付与(3ターン)",
       "cn": "付与自身毅力状态(1次·3回合·可与其他毅力状态叠加)＆高概率发动的毅力状态(3回合·可与其他非概率发动的毅力状态重复▲)＆「毅力发动时己方全体▲的宝具威力提升(5回合)的状态」(3回合)＆「受击时自身的暴击威力提升(5回合)的状态」(3回合)▲＆目标集中状态(3回合)",
       "tw": "賦予自身毅力狀態(1次．3回合可與其他毅力狀態重複)＆高機率發動的毅力狀態(3回合可與其他非機率發動的毅力狀態重複▲)＆「毅力發動時我方全體▲的寶具威力提升(5回合)的狀態」(3回合)＆「受擊時自身的爆擊威力提升(5回合)的狀態」(3回合)▲＆目標集中狀態(3回合)",
-      "na": "Apply Guts (1 time, 3 turns, stackable with other Guts) & apply Guts (3 turns, stackable with other Guts that don't activate by chance) ▲ with a high activation chance & apply a state that \"increases NP Strength (5 turns) for all allies ▲ when Guts is triggered\" (3 turns) & apply \"a state that increases your Critical Strength (5 turns) when damaged\" (3 turns) ▲ & apply Target Focus (3 turns) for yourself",
+      "na": "Apply Guts (1 time, 3 turns, stackable with other Guts) & Guts with a high activation chance (3 turns, stackable with Guts states other than those with an activation chance ▲) & a state that \"increases NP Strength (5 turns) for all allies ▲ when Guts is activated\" (3 turns) & a state that \"increases Critical Strength (5 turns) for yourself when damaged\" (3 turns) ▲ & Target Focus (3 turns) for yourself",
       "kr": "자신에게 근성 상태 부여(1회・3턴・다른 근성 상태와 중복 가능)&높은 확률로 발동하는 근성 상태 부여(3턴・다른 확률 발동이 아닌 근성 상태와 중복 가능▲)&‘근성 발동 시 아군 전체▲의 보구 위력 UP(5턴)하는 상태’ 를 부여(3턴)&‘대미지를 받을 때 자신의 크리티컬 위력 UP(5턴)하는 상태’ 부여(3턴)▲&타깃 집중 상태 부여(3턴)"
     },
     "自身にガッツ状態を付与(1回・5ターン) ＋ 〔王〕特性の敵単体の攻撃力をダウン(1ターン)": {
