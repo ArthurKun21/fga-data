@@ -97280,5 +97280,36 @@
         "detail": "クエストクリア時に得られる〔バーサーカー〕クラスの絆を20%増やす[最大解放]"
       }
     ]
+  },
+  {
+    "id": 9312710,
+    "collection_no": 2723,
+    "name": "無間冤罪地獄からの脱出",
+    "original_name": "無間冤罪地獄からの脱出",
+    "type": "servantEquip",
+    "flag": "svtEquipCampaign",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9312710": "https://static.atlasacademy.io/JP/CharaGraph/9312710/9312710a.png"
+      },
+      "faces": {
+        "9312710": "https://static.atlasacademy.io/JP/Faces/f_93127100.png"
+      },
+      "equip_face": {
+        "9312710": "https://static.atlasacademy.io/JP/EquipFaces/f_93127100.png"
+      }
+    },
+    "atk_max": 100,
+    "hp_max": 100,
+    "skills": [
+      {
+        "id": 995527,
+        "name": "無間冤罪地獄からの脱出",
+        "original_name": "無間冤罪地獄からの脱出",
+        "detail": "クエストクリア時に得られる魔術礼装EXPを50増やす"
+      }
+    ]
   }
 ]
