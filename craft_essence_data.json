@@ -97311,5 +97311,36 @@
         "detail": "クエストクリア時に得られる魔術礼装EXPを50増やす"
       }
     ]
+  },
+  {
+    "id": 9312700,
+    "collection_no": 2724,
+    "name": "カルデア学園ウィンターキャンプ",
+    "original_name": "カルデア学園ウィンターキャンプ",
+    "type": "servantEquip",
+    "flag": "svtEquipCampaign",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9312700": "https://static.atlasacademy.io/JP/CharaGraph/9312700/9312700a.png"
+      },
+      "faces": {
+        "9312700": "https://static.atlasacademy.io/JP/Faces/f_93127000.png"
+      },
+      "equip_face": {
+        "9312700": "https://static.atlasacademy.io/JP/EquipFaces/f_93127000.png"
+      }
+    },
+    "atk_max": 100,
+    "hp_max": 100,
+    "skills": [
+      {
+        "id": 995531,
+        "name": "カルデア学園ウィンターキャンプ",
+        "original_name": "カルデア学園ウィンターキャンプ",
+        "detail": "クエストクリア時に得られる魔術礼装EXPを50増やす"
+      }
+    ]
   }
 ]
