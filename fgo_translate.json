@@ -1747,7 +1747,7 @@
       "jp": "[servantName 2800800](プリテンダー)装備時のみ、自身がフィールドにいる間、味方全体のArtsカード性能を10%アップ＆NP獲得量を10%アップ",
       "cn": "[servantName 2800800](身披角色者)装备,且自身在场时,己方全体的技指令卡性能提升10%＆宝具值获得量提升10%",
       "tw": "[servantName 2800800](Pretender)裝備，且自身在場時，我方全體的Arts指令卡性能提升10%＆NP獲得量提升10%",
-      "na": "When equipped on Abigail Williams (Santa):\n Increases party's Arts performance by 10%,\n Increases party's NP generation rate by 10%\nwhile self is on the field.",
+      "na": "Increase Arts Card effectiveness by 10% & NP Gain by 10% for all allies only if [servantName 2800800] (Pretender) is equipped with this Craft Essence when she is on the field",
       "kr": "[servantName 2800800](프리텐더) 장착 시 자신이 필드에 있는 동안 아군 전체의 아츠 카드 성능 10% UP&NP 획득량 10% UP"
     },
     "[servantName 2800900](プリテンダー)装備時のみ、自身の宝具威力を30%アップ＆Extra Attackカード性能を100%アップ": {
@@ -2846,7 +2846,7 @@
       "jp": "[servantName 705000](バーサーカー)装備時のみ、自身がフィールドにいる間、味方全体のNP獲得量を10%アップ＆宝具威力を10%アップ",
       "cn": "[servantName 705000](狂战士)装备,且自身在场时,己方全体的宝具值获得量提升10%＆宝具威力提升10%",
       "tw": "[servantName 705000](Berserker)裝備，且自身在場時，我方全體的NP獲得量提升10%＆寶具威力提升10%",
-      "na": "When equipped on Louhi:\n Increases party's NP generation rate by 10%,\n Increases party's NP damage by 10%\nwhile self is on the field.",
+      "na": "Increase NP Gain by 10% & NP Strength by 10% for all allies only if [servantName 705000] (Berserker) is equipped with this Craft Essence when she is on the field",
       "kr": "[servantName 705000](버서커) 장착 시 자신이 필드에 있는 동안 아군 전체의 NP 획득량 10% UP&보구 위력 10% UP"
     },
     "[servantName 705100](バーサーカー)装備時のみ、自身の宝具威力を30%アップ＆〔秩序〕特性に対するクリティカル威力を30%アップ＆〔善〕特性に対するクリティカル威力を30%アップ": {
@@ -10585,7 +10585,11 @@
       "kr": "칼데아 여름의 추천 도서"
     },
     "カルデア学園ウィンターキャンプ": {
-      "jp": "カルデア学園ウィンターキャンプ"
+      "jp": "カルデア学園ウィンターキャンプ",
+      "cn": "迦勒底学园冬令营",
+      "tw": "迦勒底學園冬令營",
+      "na": "Chaldea Academy Winter Camp",
+      "kr": "칼데아 학원 윈터 캠프"
     },
     "カルデア学園制服": {
       "jp": "カルデア学園制服",
@@ -12117,21 +12121,21 @@
       "jp": "クロネコティーカップのドロップ獲得数を1個増やす【『ポホヨラのクリスマス・イブ』イベント期間限定】",
       "cn": "黑猫茶杯的掉落获得数增加1个【『波赫约拉的圣诞前夜』活动限定】",
       "tw": "黑貓茶杯的掉落獲得數增加1個【『波赫約拉的平安夜』活動限定】",
-      "na": "Increase Black Cat Tea Cup amount per drop by 1 [Event Only]",
+      "na": "Increase Black Cat Teacup amount per drop by 1 [Event Only]",
       "kr": "검은 고양이 티컵의 획득 개수 1개 증가[“포흐욜라의 크리스마스 이브” 이벤트 기간 한정]"
     },
     "クロネコティーカップのドロップ獲得数を2個増やす[最大解放]【『ポホヨラのクリスマス・イブ』イベント期間限定】": {
       "jp": "クロネコティーカップのドロップ獲得数を2個増やす[最大解放]【『ポホヨラのクリスマス・イブ』イベント期間限定】",
       "cn": "黑猫茶杯的掉落获得数增加2个[最大解放]【『波赫约拉的圣诞前夜』活动限定】",
       "tw": "黑貓茶杯的掉落獲得數增加2個[最大解放]【『波赫約拉的平安夜』活動限定】",
-      "na": "Increase Black Cat Tea Cup amount per drop by 2 [MAX] [Event Only]",
+      "na": "Increase Black Cat Teacup amount per drop by 2 [MAX] [Event Only]",
       "kr": "검은 고양이 티컵의 획득 개수 2개 증가[최대해방][“포흐욜라의 크리스마스 이브” 이벤트 기간 한정]"
     },
     "クロネコティーカップのドロップ獲得数アップ": {
       "jp": "クロネコティーカップのドロップ獲得数アップ",
       "cn": "黑猫茶杯的掉落获得数提升",
       "tw": "黑貓茶杯的掉落獲得數提升",
-      "na": "Increase amount of Black Cat Tea Cup per drop",
+      "na": "Increase Black Cat Teacup amount per drop",
       "kr": "검은 고양이 티컵 획득 개수 UP"
     },
     "クークーカカオのドロップ獲得数を1個増やす【『バレンタイン2018』イベント期間限定】": {
@@ -17997,21 +18001,21 @@
       "jp": "バレエ鑑賞チケットのドロップ獲得数を1個増やす【『ポホヨラのクリスマス・イブ』イベント期間限定】",
       "cn": "芭蕾演出券的掉落获得数增加1个【『波赫约拉的圣诞前夜』活动限定】",
       "tw": "芭蕾鑑賞券的掉落獲得數增加1個【『波赫約拉的平安夜』活動限定】",
-      "na": "Increase Ballet Show Ticket amount per drop by 1 [Event Only]",
+      "na": "Increase Ballet Ticket amount per drop by 1 [Event Only]",
       "kr": "발레 감상 티켓의 획득 개수 1개 증가[“포흐욜라의 크리스마스 이브” 이벤트 기간 한정]"
     },
     "バレエ鑑賞チケットのドロップ獲得数を2個増やす[最大解放]【『ポホヨラのクリスマス・イブ』イベント期間限定】": {
       "jp": "バレエ鑑賞チケットのドロップ獲得数を2個増やす[最大解放]【『ポホヨラのクリスマス・イブ』イベント期間限定】",
       "cn": "芭蕾演出券的掉落获得数增加2个[最大解放]【『波赫约拉的圣诞前夜』活动限定】",
       "tw": "芭蕾鑑賞券的掉落獲得數增加2個[最大解放]【『波赫約拉的平安夜』活動限定】",
-      "na": "Increase Ballet Show Ticket amount per drop by 2 [MAX] [Event Only]",
+      "na": "Increase Ballet Ticket amount per drop by 2 [MAX] [Event Only]",
       "kr": "발레 감상 티켓의 획득 개수 2개 증가[최대해방][“포흐욜라의 크리스마스 이브” 이벤트 기간 한정]"
     },
     "バレエ鑑賞チケットのドロップ獲得数アップ": {
       "jp": "バレエ鑑賞チケットのドロップ獲得数アップ",
       "cn": "芭蕾演出券的掉落获得数提升",
       "tw": "芭蕾鑑賞券的掉落獲得數提升",
-      "na": "Increase amount of Ballet Show Ticket per drop",
+      "na": "Increase Ballet Ticket amount per drop",
       "kr": "발레 감상 티켓 획득 개수 UP"
     },
     "バレンタイン・ウィッチーズ": {
@@ -19278,7 +19282,7 @@
       "jp": "フラワー・ドール",
       "cn": "花之人偶",
       "tw": "花之人偶",
-      "na": "FLower Doll",
+      "na": "Flower Doll",
       "kr": "플라워 돌"
     },
     "フランケンシュタイン": {
@@ -20174,21 +20178,21 @@
       "jp": "ホーリープレートのドロップ獲得数を1個増やす【『ポホヨラのクリスマス・イブ』イベント期間限定】",
       "cn": "神圣之盘的掉落获得数增加1个【『波赫约拉的圣诞前夜』活动限定】",
       "tw": "神聖餐盤的掉落獲得數增加1個【『波赫約拉的平安夜』活動限定】",
-      "na": "Increase Holy Plate amount per drop by 1 [Event Only]",
+      "na": "Increase Holly Plate amount per drop by 1 [Event Only]",
       "kr": "홀리 플레이트의 획득 개수 1개 증가[“포흐욜라의 크리스마스 이브” 이벤트 기간 한정]"
     },
     "ホーリープレートのドロップ獲得数を2個増やす[最大解放]【『ポホヨラのクリスマス・イブ』イベント期間限定】": {
       "jp": "ホーリープレートのドロップ獲得数を2個増やす[最大解放]【『ポホヨラのクリスマス・イブ』イベント期間限定】",
       "cn": "神圣之盘的掉落获得数增加2个[最大解放]【『波赫约拉的圣诞前夜』活动限定】",
       "tw": "神聖餐盤的掉落獲得數增加2個[最大解放]【『波赫約拉的平安夜』活動限定】",
-      "na": "Increase Holy Plate amount per drop by 2 [MAX] [Event Only]",
+      "na": "Increase Holly Plate amount per drop by 2 [MAX] [Event Only]",
       "kr": "홀리 플레이트의 획득 개수 2개 증가[최대해방][“포흐욜라의 크리스마스 이브” 이벤트 기간 한정]"
     },
     "ホーリープレートのドロップ獲得数アップ": {
       "jp": "ホーリープレートのドロップ獲得数アップ",
       "cn": "神圣之盘的掉落获得数提升",
       "tw": "神聖餐盤的掉落獲得數提升",
-      "na": "Increase amount of Holy Plate per drop",
+      "na": "Increase Holly Plate amount per drop",
       "kr": "홀리 플레이트 획득 개수 UP"
     },
     "ホーリー・シャイン": {
@@ -21392,7 +21396,7 @@
       "jp": "メリーフォークのドロップ獲得数アップ",
       "cn": "快乐之叉的掉落获得数提升",
       "tw": "快樂餐叉的掉落獲得數提升",
-      "na": "Increase amount of Merry Fork per drop",
+      "na": "Increase Merry Fork amount per drop",
       "kr": "메리 포크 획득 개수 UP"
     },
     "メリー・クリスマス": {
@@ -27216,7 +27220,7 @@
       "jp": "味方全体のArtsカード性能をアップ(3ターン)▲ ＋ 〔暗闇〕のフィールドにおいてのみ、味方全体の宝具威力をアップ(3ターン)▲ ＋ 自身の弱体付与成功率をアップ(3ターン)▲＆弱体耐性をアップ(3ターン)▲",
       "cn": "己方全体的技指令卡性能提升(3回合)▲＋仅在〔黑暗〕场地上时,己方全体的宝具威力提升(3回合)▲＋自身的弱化付与成功率提升(3回合)▲＆弱化耐性提升(3回合)▲",
       "tw": "我方全體的Arts指令卡性能提升(3回合)▲＋僅在〔黑暗〕場地上時，我方全體的寶具威力提升(3回合)▲＋自身的弱化賦予成功率提升(3回合)▲＆弱化耐性提升(3回合)▲",
-      "na": "Increase Arts Card effectiveness (3 turns) ▲ for all allies + Increase NP Strength (3 turns) ▲ for all allies only when on a [Darkness] field + Increase Debuff Success Rate (3 turns) ▲ & Debuff Resist (3 turns) ▲ for yourself",
+      "na": "Increase Arts Card effectiveness (3 turns) ▲ for all allies + Increase NP Strength (3 turns) ▲ only when on a [Darkness] field for all allies + Increase Debuff Success Rate (3 turns) ▲ & Debuff Resist (3 turns) ▲ for yourself",
       "kr": "아군 전체의 아츠 카드 성능 UP(3턴)▲ + [어둠]인 필드에서 아군 전체의 보구 위력 UP(3턴)▲ + 자신의 약화 부여 성공률 UP(3턴)▲&약화 내성 UP(3턴)▲"
     },
     "味方全体のArtsカード性能をアップ(3ターン)▲＆Busterカード性能をアップ(3ターン)▲＆宝具威力をアップ(3ターン)▲＆スター発生率をアップ(3ターン)＆弱体状態を解除": {
@@ -27538,7 +27542,7 @@
       "jp": "味方全体のNPを増やす＆宝具使用時のチャージ段階を1段階引き上げる状態を付与(1回・3ターン) ＋ 味方全体の〔子供のサーヴァント〕に最大HPがアップする状態を付与(3ターン) ＋ スターを獲得",
       "cn": "己方全体的宝具值增加＆付与使用宝具时充能阶段上升1级的状态(1次·3回合)＋付与己方全体〔孩童从者〕最大生命值提升的状态(3回合)＋获得暴击星",
       "tw": "我方全體的NP增加＆賦予使用寶具時Charge階段上升1級的狀態(1次．3回合)＋賦予我方全體〔孩童從者〕最大HP提升的狀態(3回合)＋獲得爆擊星",
-      "na": "Increase NP Gauge & increase NP Charge by 1 level when using NP (1 time, 3 turns) for all allies + Apply a state that increases Max HP (3 turns) for all [Child Servants] + Gain C. Stars",
+      "na": "Increase NP Gauge & NP Charge by 1 level when using NP (1 time, 3 turns) for all allies + Increase Max HP (3 turns) for all [Child Servant] allies + Gain C. Stars ",
       "kr": "아군 전체의 NP 증가&보구 사용 시 차지 단계가 1단계 증가하는 상태 부여(1회・3턴) + 아군 전체의 [어린이 서번트]에게 최대 HP 증가 상태 부여(3턴) + 스타 획득"
     },
     "味方全体のNPを増やす＆宝具威力をアップ(3ターン) ＋ 敵全体に宝具封印状態を付与(1ターン)＆毒状態を付与(3ターン)": {
@@ -27755,7 +27759,7 @@
       "jp": "味方全体のQuickカード性能をアップ(3ターン)＆Busterカード性能をアップ(3ターン)＆回避状態を付与(1回・3ターン) ＋ フィールドを〔暗闇〕状態にする(5ターン)",
       "cn": "己方全体的迅指令卡性能提升(3回合)＆力指令卡性能提升(3回合)＆付与回避状态(1次·3回合)＋让场地陷入〔黑暗〕状态(5回合)",
       "tw": "我方全體的Quick指令卡性能提升(3回合)＆Buster指令卡性能提升(3回合)＆賦予迴避狀態(1次．3回合)＋讓場地陷入〔黑暗〕狀態(5回合)",
-      "na": "Increase Quick Card effectiveness (3 turns) & Buster Card effectiveness (3 turns) & apply Evade (1 time, 3 turns) for all allies + change field to [Darkness] state (5 turns)",
+      "na": "Increase Quick Card effectiveness (3 turns) & Buster Card effectiveness (3 turns) & apply Evade (1 time, 3 turns) for all allies + Change field to [Darkness] (5 turns)",
       "kr": "아군 전체의 퀵 카드 성능 UP(3턴)&버스터 카드 성능 UP(3턴)&회피 상태 부여(1회・3턴) + 필드를 [어둠] 상태로 한다(5턴)"
     },
     "味方全体のQuickカード性能をアップ(3ターン)＆Busterカード性能をアップ(3ターン)＆宝具使用時のチャージ段階を1段階引き上げる状態を付与(1回・3ターン)": {
@@ -29645,7 +29649,7 @@
       "jp": "味方単体のNPを増やす▲＆宝具使用時のチャージ段階を1段階引き上げる状態を付与(1回・3ターン)▲＆スター発生率をアップ(3ターン)",
       "cn": "己方单体的宝具值增加▲＆付与使用宝具时充能阶段上升1级的状态(1次·3回合)▲＆暴击星掉落率提升(3回合)",
       "tw": "我方單體的NP增加▲＆賦予使用寶具時Charge階段上升1級的狀態(1次．3回合)▲＆爆擊星掉落率提升(3回合)",
-      "na": "Increase NP Gauge ▲ & increase NP Charge by 1 level when using NP (1 time, 3 turns) ▲ & C. Star Drop Rate (3 turns) for a single ally",
+      "na": "Increase NP Gauge ▲ & NP Charge by 1 level when using NP (1 time, 3 turns) ▲ & C. Star Drop Rate (3 turns) for a single ally",
       "kr": "아군 한 명의 NP 증가▲&보구 사용 시 차지 단계가 1단계 증가하는 상태 부여(1회・3턴)▲&스타 발생률 UP(3턴)"
     },
     "味方単体のNPを増やす▲＆弱体状態を解除 ＋ 自身に〔地の力を持つ敵〕特攻状態を付与(3ターン)▲＆NP獲得量をアップ(3ターン)▲": {
@@ -31647,7 +31651,7 @@
       "jp": "天体軌道調整 B",
       "cn": "天体轨道调整 B",
       "tw": "天體軌道調整 B",
-      "na": "Celestial Orbit Tuning B",
+      "na": "Celestial Orbit Adjustment B",
       "kr": "천체 궤도 조정 B"
     },
     "天使が聖夜に鳴らす鐘 EX": {
@@ -36260,7 +36264,7 @@
       "jp": "掌にある灯",
       "cn": "掌中灯火",
       "tw": "掌中燈火",
-      "na": "Lamp in Hand",
+      "na": "The Light I Hold",
       "kr": "손바닥에 있는 등불"
     },
     "掌上の楼閣": {
@@ -36771,7 +36775,7 @@
       "jp": "敵全体にスタン状態を付与(1ターン)＆防御強化状態を解除＆毒状態を付与(5ターン)＆呪い状態を付与(5ターン)＆HP回復量をダウン(5ターン)",
       "cn": "付与敌方全体晕眩状态(1回合)＆解除防御强化状态＆付与毒状态(5回合)＆付与诅咒状态(5回合)＆生命值回复量降低(5回合)",
       "tw": "賦予敵方全體暈眩狀態(1回合)＆解除防禦強化狀態＆賦予毒狀態(5回合)＆賦予詛咒狀態(5回合)＆HP恢復量降低(5回合)",
-      "na": "Inflict Stun (1 turn) & Remove DEF Buffs & inflict Poison (5 turns) & inflict Curse (5 turns) & decrease HP Recovery amount (5 turns) for all enemies",
+      "na": "Inflict Stun (1 turn) & remove DEF buffs & inflict Poison (5 turns) & Curse (5 turns) & decrease HP Recovery amount (5 turns) for all enemies",
       "kr": "적 전체에게 스턴 상태 부여(1턴)&방어 강화 상태 해제&독 상태 부여(5턴)&저주 상태 부여(5턴)&HP 회복량 DOWN(5턴)"
     },
     "敵全体に中確率で〔魅了〕状態を付与(1ターン) ＋ 自身のNPを増やす＆宝具威力をアップ(3ターン)": {
@@ -36962,6 +36966,9 @@
       "tw": "對敵方全體發動強大的〔擁有星之力的敵人〕特攻攻擊<Over Charge時特攻威力提升>▲＆Arts攻擊耐性下降▲(3回合)<Over Charge時效果提升>＋獲得爆擊星▲",
       "na": "Deal effective [Enemies with Star's Power] damage to all enemies <Special Attack effectiveness increases with Overcharge>▲ & decrease Arts attack Resist▲ (3 turns) <effect increases with Overcharge> ＋ Gain C. Stars▲",
       "kr": "적 전체에게 강력한 [별의 힘을 가진 적] 특공 공격<오버차지로 특공 위력 UP>▲&아츠 공격 내성 DOWN▲(3턴)<오버차지로 효과 UP> + 스타 획득▲"
+    },
+    "敵全体に強力な〔混沌〕特攻攻撃<オーバーチャージで特攻威力アップ>▲ ＋ 自身に毎ターンスター獲得状態を付与(3ターン)<オーバーチャージで効果アップ> ＋ 味方全体のNPを少し増やす▲": {
+      "jp": "敵全体に強力な〔混沌〕特攻攻撃<オーバーチャージで特攻威力アップ>▲ ＋ 自身に毎ターンスター獲得状態を付与(3ターン)<オーバーチャージで効果アップ> ＋ 味方全体のNPを少し増やす▲"
     },
     "敵全体に強力な〔神性〕特攻攻撃<オーバーチャージで特攻威力アップ>": {
       "jp": "敵全体に強力な〔神性〕特攻攻撃<オーバーチャージで特攻威力アップ>",
@@ -42063,7 +42070,7 @@
       "jp": "極星天球殻循環",
       "cn": "极星天球壳循环",
       "tw": "極星天球殼循環",
-      "na": "Polar Star Celestial Sphere Shell Circulation",
+      "na": "Pohjantähti Levikki",
       "kr": "극성천구각순환"
     },
     "楽園の一杯": {
@@ -42464,6 +42471,9 @@
       "tw": "歌仙的詩歌 B",
       "na": "Great Poet's Poem B",
       "kr": "가선의 시가 B"
+    },
+    "歓喜たる獣狩 A+": {
+      "jp": "歓喜たる獣狩 A+"
     },
     "正射必中": {
       "jp": "正射必中",
@@ -46739,7 +46749,7 @@
       "jp": "破滅の難題 B",
       "cn": "破灭的难题 B",
       "tw": "破滅的難題 B",
-      "na": "The Challenge in Destruction B",
+      "na": "Ruinous Challenge B",
       "kr": "파멸의 난제 B"
     },
     "破魔の紅薔薇、必滅の黄薔薇": {
@@ -48671,7 +48681,7 @@
       "jp": "聖夜の贈り物 A",
       "cn": "圣夜的礼物 A",
       "tw": "聖夜的禮物 A",
-      "na": "Gifts of the Holy Night A",
+      "na": "Gift of the Holy Night A",
       "kr": "성야의 선물 A"
     },
     "聖夜の運転者 A": {
@@ -49189,14 +49199,14 @@
       "jp": "自身に「自身がフィールドにいる間、マスタースキルの一部の効果をアップする状態」を付与(3ターン)＆NP獲得量をアップ(3ターン)＆スター発生率を大アップ(3ターン)＆回避状態を付与(2回・3ターン)",
       "cn": "付与自身「自身在场时,部分御主技能效果提升的状态」(3回合)＆宝具值获得量提升(3回合)＆暴击星掉落率大幅提升(3回合)＆付与回避状态(2次·3回合)",
       "tw": "賦予自身「自身在場時，部分御主技能效果提升的狀態」(3回合)＆NP獲得量提升(3回合)＆爆擊星掉落率大幅提升(3回合)＆賦予迴避狀態(2次．3回合)",
-      "na": "Apply status \"increase certain Master Skills' effects while you are on the field\" (3 turns) to yourself & Increase NP Gain (3 turns) & Greatly increase C. Star Drop Rate (3 turns) & Apply Evade (2 times, 3 turns)",
+      "na": "Apply a state that \"increases certain Master Skills' effects when you are on the field\" (3 turns) & increase NP Gain (3 turns) & greatly increase C. Star Drop Rate (3 turns) & apply Evade (2 times, 3 turns) for yourself",
       "kr": "자신에게 '자신이 필드에 있는 동안 마스터 스킬 일부 효과를 UP하는 상태' 부여(3턴)&NP 획득량 UP(3턴)&스타 발생률을 크게 UP(3턴)&회피 상태 부여(2회・3턴)"
     },
     "自身に「自身がフィールドにいる間、マスタースキルの一部の効果を少しアップする状態」を付与(3ターン) ＋ 味方全体のArtsカード性能をアップ(3ターン)<オーバーチャージで効果アップ>＆クリティカル威力をアップ(3ターン)＆HPを回復 ＋ 敵全体のチャージを減らす": {
       "jp": "自身に「自身がフィールドにいる間、マスタースキルの一部の効果を少しアップする状態」を付与(3ターン) ＋ 味方全体のArtsカード性能をアップ(3ターン)<オーバーチャージで効果アップ>＆クリティカル威力をアップ(3ターン)＆HPを回復 ＋ 敵全体のチャージを減らす",
       "cn": "付与自身「当自身在场地上时，御主技能的部分效果小幅提升的状态」(3回合)＋己方全体的技指令卡性能提升(3回合)<过量充能时效果提升>＆暴击威力提升(3回合)＆生命值回复＋减少敌方全体充能",
       "tw": "賦予自身「當自身在場地上時，御主技能的部分效果少量提升的狀態」(3回合)＋我方全體的Arts指令卡性能提升(3回合)<Over Charge時效果提升>＆爆擊威力提升(3回合)＆恢復HP＋減少敵方全體Charge",
-      "na": "Apply a state that slightly increases some Master Skill effects while you are on the field (3 turns) to yourself ＋ Increase Arts Card effectiveness (3 turns) <effect increases with Overcharge> & increase Critical Strength (3 turns) & restore HP for all allies ＋ Reduce charge for all enemies",
+      "na": "Apply a state that \"slightly increases certain Master Skills' effects when you are on the field\" (3 turns) for yourself + Increase Arts Card effectiveness (3 turns) <effect increases with Overcharge> & Critical Strength (3 turns) & restore HP for all allies + Decrease Charge for all enemies",
       "kr": "자신에게 ‘자신이 필드에 있는 동안, 마스터 스킬의 일부 효과를 조금 UP하는 상태’ 를 부여(3턴) + 아군 전체의 아츠 카드 성능 UP(3턴)<오버차지로 효과 UP>&크리티컬 위력 UP(3턴)&HP 회복 + 적 전체의 차지 감소"
     },
     "自身に「通常攻撃時に敵単体の防御力をダウン(3ターン)する状態」を付与(3回・5ターン)＆「クリティカル攻撃時に敵単体の強化状態を解除する状態」を付与(3回・5ターン)＆「被ダメージ時に敵単体のクリティカル威力をダウン(3ターン)する状態」を付与(3回・5ターン)＆「被クリティカルダメージ時に味方全体のHPを回復する状態」を付与(3回・5ターン)<オーバーチャージで回復効果アップ・HPが0の対象は回復不能>＆攻撃力を大アップ(3ターン)": {
@@ -51488,6 +51498,9 @@
       "na": "Apply Evade (1 turn) & increase ATK (1 turn) & increase Critical Strength (1 turn) ▲ for yourself",
       "kr": "자신에게 회피 상태 부여(1턴)&공격력 UP(1턴)&크리티컬 위력 UP(1턴)▲"
     },
+    "自身に回避状態を付与(1ターン)＆攻撃力をアップ(3ターン)▲＆クリティカル威力をアップ(3ターン)＆〔地の力を持つ敵〕特攻状態を付与(3ターン)▲＆NPを増やす▲": {
+      "jp": "自身に回避状態を付与(1ターン)＆攻撃力をアップ(3ターン)▲＆クリティカル威力をアップ(3ターン)＆〔地の力を持つ敵〕特攻状態を付与(3ターン)▲＆NPを増やす▲"
+    },
     "自身に回避状態を付与(1ターン)＆攻撃力をアップ(3ターン)▲＆防御力をアップ▲(3ターン) ＋ スターを大量獲得▲": {
       "jp": "自身に回避状態を付与(1ターン)＆攻撃力をアップ(3ターン)▲＆防御力をアップ▲(3ターン) ＋ スターを大量獲得▲",
       "cn": "付与自身回避状态(1回合)＆攻击力提升(3回合)▲＆防御力提升▲(3回合)＋获得大量暴击星▲",
@@ -51926,14 +51939,14 @@
       "jp": "自身に弱体無効状態(3回)を付与＆宝具威力を15%アップ",
       "cn": "付与自身弱化无效状态(3次)＆宝具威力提升15%",
       "tw": "賦予自身弱化無效狀態(3次)＆寶具威力提升15%",
-      "na": "Grants self Debuff Immunity for 3 times.\n Increases NP damage by 15%.",
+      "na": "Apply Debuff Immune (3 times) & increase NP Strength by 15% for yourself",
       "kr": "자신에게 약화 무효 상태(3회) 부여&보구 위력 15% UP"
     },
     "自身に弱体無効状態(3回)を付与＆宝具威力を20%アップ[最大解放]": {
       "jp": "自身に弱体無効状態(3回)を付与＆宝具威力を20%アップ[最大解放]",
       "cn": "付与自身弱化无效状态(3次)＆宝具威力提升20%[最大解放]",
       "tw": "賦予自身弱化無效狀態(3次)＆寶具威力提升20%[最大解放]",
-      "na": "Grants self Debuff Immunity for 3 times.\n Increases NP damage by 20%.",
+      "na": "Apply Debuff Immune (3 times) & increase NP Strength by 20% for yourself [MAX]",
       "kr": "자신에게 약화 무효 상태(3회) 부여&보구 위력 20% UP[최대해방]"
     },
     "自身に弱体無効状態を付与(1回)＆HPを回復": {
@@ -58296,7 +58309,7 @@
       "jp": "自身のArtsカード性能をアップ(3ターン)＆クリティカル威力をアップ(3ターン)＆毎ターンスター獲得状態を付与(3ターン)",
       "cn": "自身的技指令卡性能提升(3回合)＆暴击威力提升(3回合)＆付与每回合获得暴击星的状态(3回合)",
       "tw": "自身的Arts指令卡性能提升(3回合)＆爆擊威力提升(3回合)＆賦予每回合獲得爆擊星的狀態(3回合)",
-      "na": "Increase your Arts Card effectiveness (3 turns) & Increase Critical Strength (3 turns) & Apply a state where you gain C. Stars each turn (3 turns)",
+      "na": "Increase Arts Card effectiveness (3 turns) & Critical Strength (3 turns) & gain C. Stars each turn (3 turns) for yourself",
       "kr": "자신의 아츠 카드 성능 UP(3턴)&크리티컬 위력 UP(3턴)&매 턴 스타 획득 상태 부여(3턴)"
     },
     "自身のArtsカード性能をアップ(3ターン)＆クリティカル威力をアップ(3回・3ターン)": {
@@ -60515,7 +60528,7 @@
       "jp": "自身のNPをすごく増やす ＋ 自身を除く味方全体のNPを増やす ＋ 敵全体のクリティカル発生率をダウン(3ターン)",
       "cn": "自身的宝具值中幅增加＋除自身以外的己方全体的宝具值增加＋敌方全体暴击发生率降低(3回合)",
       "tw": "自身NP中幅增加＋除自身以外的我方全體的NP增加＋敵方全體爆擊發生率降低(3回合)",
-      "na": "Greatly increase your own NP Gauge + Increase NP Gauge for all allies except yourself + Decrease Critical Rate of all enemies (3 turns)",
+      "na": "Greatly increase NP Gauge for yourself + Increase NP Gauge for all allies excluding yourself + Decrease Critical Rate (3 turns) for all enemies",
       "kr": "자신의 NP를 크게 증가 + 자신을 제외한 아군 전체의 NP 증가 + 적 전체의 크리티컬 발생률 DOWN(3턴)"
     },
     "自身のNPをすごく増やす＆宝具威力をアップ(1ターン)": {
@@ -62321,7 +62334,7 @@
       "jp": "自身のQuickカード性能を10%アップ＆Artsカード性能を10%アップ＆クリティカル威力を5%アップ＆宝具威力を5%アップ＆NPを50%チャージした状態でバトルを開始する[最大解放]",
       "cn": "自身的迅指令卡性能提升10%＆技指令卡性能提升10%＆暴击威力提升5%＆宝具威力提升5%＆自身以宝具值已达50%的状态开始战斗[最大解放]",
       "tw": "自身的Quick指令卡性能提升10%＆Arts指令卡性能提升10%＆爆擊威力提升5%＆寶具威力提升5%＆自身以NP已達50%的狀態開始戰鬥[最大解放]",
-      "na": "Increases Quick performance by 10%.\n Increases Arts performance by 10%.\n Increases critical damage by 5%.\n Increases NP damage by 5%.\n Starts battle with 50% NP gauge charged.",
+      "na": "Increase Quick Card effectiveness by 10% & Arts Card effectiveness by 10% & Critical Strength by 5% & NP Strength by 5% & begin battle with NP charged at 50% for yourself [MAX]",
       "kr": "자신의 퀵 카드 성능 10% UP&아츠 카드 성능 10% UP&크리티컬 위력 5% UP&보구 위력 5% UP&NP를 50% 차지한 상태로 배틀을 개시[최대해방]"
     },
     "自身のQuickカード性能を10%アップ＆Artsカード性能を10%アップ＆宝具使用時にチャージ段階を2段階分上げる(1回)": {
@@ -63294,7 +63307,7 @@
       "jp": "自身のQuickカード性能を8%アップ＆Artsカード性能を8%アップ＆クリティカル威力を3%アップ＆宝具威力を3%アップ＆NPを30%チャージした状態でバトルを開始する",
       "cn": "自身的迅指令卡性能提升8%＆技指令卡性能提升8%＆暴击威力提升3%＆宝具威力提升3%＆自身以宝具值已达30%的状态开始战斗",
       "tw": "自身的Quick指令卡性能提升8%＆Arts指令卡性能提升8%＆爆擊威力提升3%＆寶具威力提升3%＆自身以NP已達30%的狀態開始戰鬥",
-      "na": "Increases Quick performance by 8%.\n Increases Arts performance by 8%.\n Increases critical damage by 3%.\n Increases NP damage by 3%.\n Starts battle with 30% NP gauge charged.",
+      "na": "Increase Quick Card effectiveness by 8% & Arts Card effectiveness by 8% & Critical Strength by 3% & NP Strength by 3% & begin battle with NP charged at 30% for yourself",
       "kr": "자신의 퀵 카드 성능 8% UP&아츠 카드 성능 8% UP&크리티컬 위력 3% UP&보구 위력 3% UP&NP를 30% 차지한 상태로 배틀을 개시"
     },
     "自身のQuickカード性能を8%アップ＆Artsカード性能を8%アップ＆クリティカル威力を5%アップ": {
@@ -67242,7 +67255,7 @@
       "jp": "自身の宝具威力をアップ(3ターン)<オーバーチャージで効果アップ>＆NP獲得量をアップ(3ターン) ＋ 敵全体に強力な攻撃＆やけど状態を付与(5ターン) ＋ 自身を除く味方全体の宝具威力をアップ(3ターン)<オーバーチャージで効果アップ>＆NP獲得量をアップ(3ターン)",
       "cn": "自身宝具威力提升(3回合)<过量充能时效果提升>＆宝具值获得量提升(3回合)＋对敌方全体发动强大的攻击＆付与灼伤状态(5回合)＋除自身以外的己方全体的宝具威力提升(3回合)<过量充能时效果提升>＆宝具值获得量提升(3回合)",
       "tw": "自身寶具威力提升(3回合)<Over Charge時效果提升>＆NP獲得量提升(3回合)＋對敵方全體發動強大的攻擊＆賦予灼傷狀態(5回合)＋除自身以外的我方全體的寶具威力提升(3回合)<Over Charge時效果提升>＆NP獲得量提升(3回合)",
-      "na": "Increase NP Strength (3 turns) <effect increases with Overcharge> & increase NP Gain (3 turns) for yourself ＋ Deal heavy damage & inflict Burn (5 turns) for all enemies ＋ Increase NP Strength (3 turns) <effect increases with Overcharge> & increase NP Gain (3 turns) for all allies excluding yourself",
+      "na": "Increase NP Strength (3 turns) <effect increases with Overcharge> & NP Gain (3 turns) for yourself + Deal heavy damage & inflict Burn (5 turns) to all enemies + Increase NP Strength (3 turns) <effect increases with Overcharge> & NP Gain (3 turns) for all allies excluding yourself",
       "kr": "자신의 보구 위력 UP(3턴)<오버차지로 효과 UP>&NP 획득량 UP(3턴) + 적 전체에게 강력한 공격&화상 상태 부여(5턴) + 자신을 제외한 아군 전체의 보구 위력 UP(3턴)<오버차지로 효과 UP>&NP 획득량 UP(3턴)"
     },
     "自身の宝具威力をアップ(3ターン)<オーバーチャージで効果アップ>＆〔巨人〕特攻状態を付与(1ターン)＆〔超巨大〕特攻状態を付与(1ターン) ＋ 敵全体に強力な攻撃 ＋ 味方全体のNPを少し増やす ＋ 自身を除く味方全体の動物<猛獣・魔獣型のサーヴァント・ケモノ科のサーヴァント>(一部を除く)のNPを少し増やす": {
@@ -68544,7 +68557,7 @@
       "jp": "自身の登場時にスターを10個獲得(1回)＆クリティカル威力を5%アップ＆宝具威力を5%アップ",
       "cn": "自身登场时获得10个暴击星(1次)＆自身的暴击威力提升5%＆宝具威力提升5%",
       "tw": "自身登場時獲得10個爆擊星(1次)＆自身的爆擊威力提升5%＆寶具威力提升5%",
-      "na": "Gains 10 critical stars for 1 time when entering the field.\n Increases critical damage by 5%.\n Increases NP damage by 5%.",
+      "na": "Gain 10 C. Stars when entering the field for the first time (1 time) & increase Critical Strength by 5% & NP Strength by 5% for yourself",
       "kr": "자신의 등장 시 스타 10개 획득(1회)&크리티컬 위력 5% UP&보구 위력 5% UP"
     },
     "自身の登場時にスターを10個獲得(1回)＆クリティカル威力を5%アップ＆被ダメージを100カットする状態を付与": {
@@ -68677,7 +68690,7 @@
       "jp": "自身の登場時にスターを12個獲得(1回)＆クリティカル威力を10%アップ＆宝具威力を10%アップ[最大解放]",
       "cn": "自身登场时获得12个暴击星(1次)＆自身的暴击威力提升10%＆宝具威力提升10%[最大解放]",
       "tw": "自身登場時獲得12個爆擊星(1次)＆自身的爆擊威力提升10%＆寶具威力提升10%[最大解放]",
-      "na": "Gains 12 critical stars for 1 time when entering the field.\n Increases critical damage by 10%.\n Increases NP damage by 10%.",
+      "na": "Gain 12 C. Stars when entering the field for the first time (1 time) & increase Critical Strength by 10% & NP Strength by 10% for yourself [MAX]",
       "kr": "자신의 등장 시 스타 12개 획득(1회)&크리티컬 위력 10% UP&보구 위력 10% UP[최대해방]"
     },
     "自身の登場時にスターを12個獲得(1回)＆クリティカル威力を10%アップ＆被ダメージを200カットする状態を付与[最大解放]": {
@@ -68824,7 +68837,7 @@
       "jp": "自身の被ダメージを100カットする状態を付与＆クリティカル威力を3%アップ＆NP獲得量を3%アップ",
       "cn": "付与自身被伤害减免100的状态＆暴击威力提升3%＆宝具值获得量提升3%",
       "tw": "賦予自身被傷害減免100的狀態＆爆擊威力提升3%＆NP獲得量提升3%",
-      "na": "Reduces damage taken by 100.\n Increases critical damage by 3%.\n Increases NP generation rate by 3%.",
+      "na": "Apply Damage Cut 100 & increase Critical Strength by 3% & NP Gain by 3% for yourself",
       "kr": "자신의 받는 대미지 100 컷 상태 부여&크리티컬 위력 3% UP&NP 획득량 3% UP"
     },
     "自身の被ダメージを100カットする状態を付与＆クリティカル威力を5%アップ": {
@@ -68887,7 +68900,7 @@
       "jp": "自身の被ダメージを200カットする状態を付与＆クリティカル威力を5%アップ＆NP獲得量を5%アップ[最大解放]",
       "cn": "付与自身被伤害减免200的状态＆暴击威力提升5%＆宝具值获得量提升5%[最大解放]",
       "tw": "賦予自身被傷害減免200的狀態＆爆擊威力提升5%＆NP獲得量提升5%[最大解放]",
-      "na": "Reduces damage taken by 200.\n Increases critical damage by 5%.\n Increases NP generation rate by 5%.",
+      "na": "Apply Damage Cut 200 & increase Critical Strength by 5% & NP Gain by 5% for yourself [MAX]",
       "kr": "자신의 받는 대미지 200 컷 상태 부여&크리티컬 위력 5% UP&NP 획득량 5% UP[최대해방]"
     },
     "自身の被ダメージを200カットする状態を付与＆宝具威力を10%アップ[最大解放]": {
@@ -76020,7 +76033,7 @@
       "jp": "赫き死の仮面 A+",
       "cn": "赫色的死之面具 A+",
       "tw": "赫色的死之面具 A+",
-      "na": "The Masque of the Red Death A+",
+      "na": "Mask of Crimson Death A+",
       "kr": "붉게 빛나는 죽음의 가면 A+"
     },
     "起源弾": {
@@ -76874,7 +76887,7 @@
       "jp": "金平糖の精の踊り EX",
       "cn": "糖梅仙子之舞 EX",
       "tw": "糖梅仙子之舞 EX",
-      "na": "Dance of the Sugar Plum Fair EX",
+      "na": "Dance of the Sugar Plum Fairy EX",
       "kr": "별사탕 요정의 춤 EX"
     },
     "金星神・火炎天主": {
@@ -79632,7 +79645,7 @@
       "jp": "鷲の魔女の祝宴",
       "cn": "鹫之魔女的祝宴",
       "tw": "鷲之魔女的祝宴",
-      "na": "Feast of the Eagle Witch",
+      "na": "Eagle Witch's Party",
       "kr": "독수리 마녀의 축연"
     },
     "鷹の巣の落日": {
