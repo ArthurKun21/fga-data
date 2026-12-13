@@ -2018,7 +2018,7 @@
     },
     "[servantName 306300](ランサー)装備時のみ、自身がフィールドにいる間、味方全体の攻撃力を10%アップ＆〔霊体(死霊またはサーヴァント)〕特攻状態を10%付与": {
       "jp": "[servantName 306300](ランサー)装備時のみ、自身がフィールドにいる間、味方全体の攻撃力を10%アップ＆〔霊体(死霊またはサーヴァント)〕特攻状態を10%付与",
-      "cn": "格蕾·Lily(Lancer)装备，且自身在场时，己方全体的攻击力提升10%＆付与对〔灵体(〔死灵〕或〔从者〕)〕10%的特攻状态",
+      "cn": "格蕾·Lily(Lancer)装备，且自身在场时，己方全体的攻击力提升10%＆付与对〔灵体(死灵或从者)〕10%的特攻状态",
       "tw": "[servantName 306300](Lancer)裝備，且自身在場時，我方全體的攻擊力提升10%＆賦予對〔靈體(死靈或從者)〕10%的特攻狀態",
       "na": "Increase all allies' ATK by 10% & apply 10% Special Attack [Spectral (Undead or Servant)] only if [servantName 306300] (Lancer) is equipped with this Craft Essence when she is on the field",
       "kr": "[servantName 306300](랜서) 장착 시 자신이 필드에 있는 동안 아군 전체의 공격력 10% UP&[영체(사령 또는 서번트)] 특공 상태 10% 부여"
@@ -42478,7 +42478,7 @@
     },
     "歓喜たる獣狩 A+": {
       "jp": "歓喜たる獣狩 A+",
-      "cn": "欢喜的兽狩猎 A+",
+      "cn": "喜悦的狩猎 A+",
       "tw": "歡喜的獸獵 A+",
       "na": "Joyful Beast Hunt A+",
       "kr": "환희의 짐승 사냥 A+"
@@ -53230,7 +53230,7 @@
     },
     "自身に毎ターンNP3%獲得状態を付与＆〔蛇・竜〕特攻状態を15%付与": {
       "jp": "自身に毎ターンNP3%獲得状態を付与＆〔蛇・竜〕特攻状態を15%付与",
-      "cn": "付与自身每回合获得NP3%的状态＆付与对〔〔蛇〕·〔龙〕〕15%的特攻状态",
+      "cn": "付与自身每回合获得NP3%的状态＆付与对〔蛇·龙〕15%的特攻状态",
       "tw": "賦予自身每回合獲得NP3%的狀態＆對〔蛇・龍〕15%的特攻狀態",
       "na": "Increase NP Gauge by 3% each turn & apply 15% Special Attack [Serpent, Dragon] for yourself",
       "kr": "자신에게 매 턴 NP 3% 획득 상태 부여&[뱀・용] 특공 상태 15% 부여"
@@ -53475,7 +53475,7 @@
     },
     "自身に毎ターンNP4%獲得状態を付与＆〔蛇・竜〕特攻状態を20%付与[最大解放]": {
       "jp": "自身に毎ターンNP4%獲得状態を付与＆〔蛇・竜〕特攻状態を20%付与[最大解放]",
-      "cn": "付与自身每回合获得NP4%的状态＆付与对〔〔蛇〕·〔龙〕〕20%的特攻状态[最大解放]",
+      "cn": "付与自身每回合获得NP4%的状态＆付与对〔蛇·龙〕20%的特攻状态[最大解放]",
       "tw": "賦予自身每回合獲得NP4%的狀態＆對〔蛇・龍〕20%的特攻狀態[最大解放]",
       "na": "Increase NP Gauge by 4% each turn & apply 20% Special Attack [Serpent, Dragon] for yourself [MAX]",
       "kr": "자신에게 매 턴 NP 4% 획득 상태 부여&[뱀・용] 특공 상태 20% 부여[최대해방]"
@@ -56436,7 +56436,7 @@
     },
     "自身のArtsカード性能を10%アップ＆Busterカード性能を10%アップ＆Extra Attackカード性能を50%アップ＆NPを50%チャージした状態でバトルを開始する[最大解放]": {
       "jp": "自身のArtsカード性能を10%アップ＆Busterカード性能を10%アップ＆Extra Attackカード性能を50%アップ＆NPを50%チャージした状態でバトルを開始する[最大解放]",
-      "cn": "自身的技指令卡性能提升10%＆力指令卡性能提升10%＆额外攻击指令卡性能提升50%＆自身以宝具值已达50%的状态开始战斗[最大解放]",
+      "cn": "自身的Arts指令卡性能提升10%＆Buster指令卡性能提升10%＆Extra Attack指令卡性能提升50%＆以NP已达50%的状态开始战斗[最大解放]",
       "tw": "自身的Arts指令卡性能提升10%＆Buster指令卡性能提升10%＆Extra Attack指令卡性能提升50%＆自身以NP已達50%的狀態開始戰鬥[最大解放]",
       "na": "Increase your Arts Card effectiveness by 10% & Buster Card effectiveness by 10% & Extra Attack Card effectiveness by 50% & begin battle with your NP charged at 50% [MAX]",
       "kr": "자신의 아츠 카드 성능 10% UP&버스터 카드 성능 10% UP&엑스트라 어택 카드 성능 50% UP&자신의 NP를 50% 차지한 상태로 배틀을 개시[최대해방]"
@@ -57465,7 +57465,7 @@
     },
     "自身のArtsカード性能を8%アップ＆Busterカード性能を8%アップ＆Extra Attackカード性能を30%アップ＆NPを30%チャージした状態でバトルを開始する": {
       "jp": "自身のArtsカード性能を8%アップ＆Busterカード性能を8%アップ＆Extra Attackカード性能を30%アップ＆NPを30%チャージした状態でバトルを開始する",
-      "cn": "自身的技指令卡性能提升8%＆力指令卡性能提升8%＆额外攻击指令卡性能提升30%＆自身以宝具值已达30%的状态开始战斗",
+      "cn": "自身的Arts指令卡性能提升8%＆Buster指令卡性能提升8%＆Extra Attack指令卡性能提升30%＆以NP已达30%的状态开始战斗",
       "tw": "自身的Arts指令卡性能提升8%＆Buster指令卡性能提升8%＆Extra Attack指令卡性能提升30%＆自身以NP已達30%的狀態開始戰鬥",
       "na": "Increase your Arts Card effectiveness by 8% & Buster Card effectiveness by 8% & Extra Attack Card effectiveness by 30% & begin battle with your NP charged at 30%",
       "kr": "자신의 아츠 카드 성능 8% UP&버스터 카드 성능 8% UP&엑스트라 어택 카드 성능 30% UP&자신의 NP를 30% 차지한 상태로 배틀을 개시"
@@ -68387,7 +68387,7 @@
       "jp": "自身の攻撃力を高確率▲でアップ(3ターン)＆毎ターンスター獲得状態を高確率▲で付与(3ターン)＆NPを増やす＆〔竜〕特攻状態を付与(3ターン)▲＆〔魔性〕特攻状態を付与(3ターン)▲",
       "cn": "自身的攻击力高概率▲提升(3回合)＆高概率▲付与每回合获得暴击星状态(3回合)＆宝具值增加＆付与对〔龙〕的特攻状态(3回合)▲＆对〔魔性〕的特攻状态(3回合)▲",
       "tw": "自身的攻擊力高機率▲提升(3回合)＆高機率▲賦予每回合獲得爆擊星狀態(3回合)＆NP增加＆賦予對〔龍〕的特攻狀態(3回合)▲＆對〔魔性〕的特攻狀態(3回合)▲",
-      "na": "Increase your ATK with high probability▲ (3 turns) & apply Gain C. Stars each turn with high probability▲ (3 turns) & increase NP & apply Special Attack [Dragon] (3 turns)▲ & apply Special Attack [Demonic] (3 turns)▲",
+      "na": "High chance ▲ to increase ATK (3 turns) & high chance ▲ to gain C. Stars each turn (3 turns) & increase NP Gauge & apply Special Attack [Dragon] (3 turns) ▲ & Special Attack [Demonic] (3 turns) ▲ for yourself",
       "kr": "자신의 공격력을 높은 확률▲로 UP(3턴)&매 턴 스타 획득 상태를 높은 확률▲로 부여(3턴)&NP 증가&[용] 특공 상태 부여(3턴)▲&[마성] 특공 상태 부여(3턴)▲"
     },
     "自身の攻撃弱体耐性を25%アップ": {
