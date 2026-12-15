@@ -49704,7 +49704,7 @@
       "jp": "自身に〔生ける炎〕状態「被ダメージ時に敵単体の防御力をダウン(3ターン)＆やけど状態を付与(3ターン)する状態」を付与(3ターン▲)＆防御力をアップ(3ターン)＆Artsカード性能をアップ(3ターン)▲＆NPを増やす▲",
       "cn": "付与自身〔活火焰〕状态「受击时降低敌方单体防御力(3回合)＆付与灼伤状态(3回合)」(3回合▲)＆防御力提升(3回合)＆技指令卡性能提升(3回合)▲＆宝具值增加▲",
       "tw": "賦予自身〔活火焰〕狀態「受擊時降低敵方單體防禦力(3回合)＆賦予灼傷狀態(3回合)」(3回合▲)＆防禦力提升(3回合)＆Arts指令卡性能提升(3回合)▲＆NP增加▲",
-      "na": "Apply [Living Flame] state where [Decrease DEF (3 turns) and inflict Burn (3 turns) to a single enemy when damaged (3 turns) ▲] & increase DEF (3 turns) & increase Arts Card effectiveness (3 turns) ▲ & increase NP Gauge ▲ for yourself",
+      "na": "Apply a [Living Flame] state that \"decreases DEF (3 turns) & inflicts Burn (3 turns) to a single enemy when damaged\" (3 turns ▲) & increase DEF (3 turns) & Arts Card effectiveness (3 turns) ▲ & NP Gauge ▲ for yourself",
       "kr": "자신에게 [살아있는 불꽃] 상태 ‘대미지를 받을 때 적 하나의 방어력 DOWN(3턴)&화상 상태 부여(3턴)하는 상태’ 부여(3턴▲)&방어력 UP(3턴)&아츠 카드 성능 UP(3턴)▲&NP 증가▲"
     },
     "自身に〔生ける炎〕状態「被ダメージ時に敵単体の防御力をダウン(3ターン)＆やけど状態を付与(3ターン)する状態」を付与(3回・3ターン)＆防御力をアップ(3ターン)": {
