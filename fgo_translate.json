@@ -845,7 +845,7 @@
       "cn": "[servantName 1001800](他人格)装备时,自身的宝具威力提升30%＆对与自身相同职阶对象的暴击威力提升30%<对部分特殊职阶无效>",
       "tw": "[servantName 1001800](Alterego)裝備時，自身的寶具威力提升30%＆對與自身相同職階對象的爆擊威力提升30%<對部分特殊職階無效>",
       "na": "Increase NP Strength by 30% & Critical Strength against enemies of the same class by 30% <no effect with certain special Classes> for yourself only if [servantName 1001800] (Alter Ego) is equipped with this Craft Essence",
-      "kr": "[servantName 1001800](얼터에고) 장착 시, 자신의 보구 위력 30% UP&자신의 클래스와 동일한 클래스에 대한 크리티컬 위력 30% UP<일부 특수한 클래스에 대해서는 무효>"
+      "kr": "[servantName 1001800](얼터에고) 장착 시 자신의 보구 위력 30% UP&자신의 클래스와 동일한 클래스에 대한 크리티컬 위력 30% UP<일부 특수한 클래스에 대해서는 무효>"
     },
     "[servantName 1001900](アルターエゴ)装備時のみ、自身がフィールドにいる間、味方全体のArtsカード性能を10%アップ＆〔精神異常〕特攻状態を10%付与": {
       "jp": "[servantName 1001900](アルターエゴ)装備時のみ、自身がフィールドにいる間、味方全体のArtsカード性能を10%アップ＆〔精神異常〕特攻状態を10%付与",
@@ -1006,7 +1006,7 @@
       "cn": "[servantName 104800](剑士)装备,且自身在场时,己方全体的迅指令卡性能提升10%＆宝具威力提升10%",
       "tw": "[servantName 104800](Saber)裝備，且自身在場時，我方全體的Quick指令卡性能提升10%＆寶具威力提升10%",
       "na": "Increase Quick Card effectiveness by 10% & increase NP Strength by 10% for all allies only if [servantName 104800] (Saber) is equipped with this Craft Essence when he is on the field",
-      "kr": "[servantName 104800](세이버) 장착 자신이 필드에 있는 동안 아군 전체의 퀵 카드 성능 10% UP&보구 위력 10% UP"
+      "kr": "[servantName 104800](세이버) 장착 시 자신이 필드에 있는 동안 아군 전체의 퀵 카드 성능 10% UP&보구 위력 10% UP"
     },
     "[servantName 104900](セイバー)装備時のみ、自身のクリティカル威力を30%アップ＆攻撃時に確率でスターを5個獲得": {
       "jp": "[servantName 104900](セイバー)装備時のみ、自身のクリティカル威力を30%アップ＆攻撃時に確率でスターを5個獲得",
@@ -1104,7 +1104,7 @@
       "cn": "[servantName 106200](剑士)装备,且自身在场时,付与己方全体对〔蛇、龙〕10%的特攻状态＆暴击威力提升20%",
       "tw": "[servantName 106200](Saber)裝備，且自身在場時，賦予我方全體對〔蛇、龍〕10%的特攻狀態＆爆擊威力提升20%",
       "na": "When equipped on Kurohime:\n Increases party's damage against Serpent or Dragon enemies by 10%,\n Increases party's critical damage by 20%\nwhile self is on the field.",
-      "kr": "[servantName 106200](세이버) 장착 시, 자신이 필드에 있는 동안, 아군 전체에게 [뱀・용] 특공 상태 10% 부여&크리티컬 위력 20% UP"
+      "kr": "[servantName 106200](세이버) 장착 시 자신이 필드에 있는 동안, 아군 전체에게 [뱀・용] 특공 상태 10% 부여&크리티컬 위력 20% UP"
     },
     "[servantName 106300](セイバー)装備時のみ、自身がフィールドにいる間、味方全体のBusterカード性能を10%アップ ＋ 自身に「ターゲット集中状態中の被ダメージ時にスターを5個獲得する状態」を付与": {
       "jp": "[servantName 106300](セイバー)装備時のみ、自身がフィールドにいる間、味方全体のBusterカード性能を10%アップ ＋ 自身に「ターゲット集中状態中の被ダメージ時にスターを5個獲得する状態」を付与",
@@ -1307,7 +1307,7 @@
       "cn": "[servantName 202900](弓兵)装备,且自身在场时,己方全体的技指令卡性能提升10%＆力指令卡性能提升10%",
       "tw": "[servantName 202900](Archer)裝備，且自身在場時，我方全體的Arts指令卡性能提升10%＆Buster指令卡性能提升10%",
       "na": "Increase all allies' Arts Card & Buster Card effectiveness by 10% only if [servantName 202900] (Archer) is equipped with this Craft Essence when she is on the field",
-      "kr": "[servantName 202900](아처) 장착시 자신이 필드에 있는 동안 아군 전체 아츠 카드 성능 10% UP&버스터 카드 성능 10% UP"
+      "kr": "[servantName 202900](아처) 장착 시 자신이 필드에 있는 동안 아군 전체 아츠 카드 성능 10% UP&버스터 카드 성능 10% UP"
     },
     "[servantName 203000](アーチャー)装備時のみ、自身がフィールドにいる間、味方全体のQuickカード性能を10%アップ＆Artsカード性能を10%アップ": {
       "jp": "[servantName 203000](アーチャー)装備時のみ、自身がフィールドにいる間、味方全体のQuickカード性能を10%アップ＆Artsカード性能を10%アップ",
@@ -1545,14 +1545,14 @@
       "cn": "[servantName 2300700](男性·月之癌)装备时,自身的宝具威力提升30%＆额外攻击指令卡性能提升50%＆付与「额外攻击时,获得10个暴击星的状态」",
       "tw": "[servantName 2300700](男性．Moon Cancer)裝備時，自身的寶具威力提升30%＆Extra Attack指令卡性能提升50%＆賦予「Extra攻擊時，獲得10個爆擊星的狀態」",
       "na": "Increase NP Strength by 30% & Extra Attack Card effectiveness by 50% & apply a state that \"gains 10 C. Stars with each Extra Attack\" for yourself only if [servantName 2300700] (Male, Moon Cancer) is equipped with this Craft Essence.",
-      "kr": "[servantName 2300700](남성・문캔서) 장착 시, 자신의 보구 위력 30% UP&엑스트라 공격 카드 성능 50% UP&‘엑스트라 공격 시 스타를 10개 획득하는 상태’ 부여"
+      "kr": "[servantName 2300700](남성・문캔서) 장착 시 자신의 보구 위력 30% UP&엑스트라 공격 카드 성능 50% UP&‘엑스트라 공격 시 스타를 10개 획득하는 상태’ 부여"
     },
     "[servantName 2300800](女性・ムーンキャンサー)装備時のみ、自身の宝具威力を30%アップ＆Extra Attackカード性能を50%アップ＆「Extra攻撃時にスターを10個獲得する状態」を付与": {
       "jp": "[servantName 2300800](女性・ムーンキャンサー)装備時のみ、自身の宝具威力を30%アップ＆Extra Attackカード性能を50%アップ＆「Extra攻撃時にスターを10個獲得する状態」を付与",
       "cn": "[servantName 2300800](女性·月之癌)装备时,自身的宝具威力提升30%＆额外攻击指令卡性能提升50%＆付与「额外攻击时,获得10个暴击星的状态」",
       "tw": "[servantName 2300800](女性．Moon Cancer)裝備時，自身的寶具威力提升30%＆Extra Attack指令卡性能提升50%＆賦予「Extra攻擊時，獲得10個爆擊星的狀態」",
       "na": "Increase NP Strength by 30% & Extra Attack Card effectiveness by 50% & apply a state that \"gains 10 C. Stars with each Extra Attack\" for yourself only if [servantName 2300700] (Female, Moon Cancer) is equipped with this Craft Essence.",
-      "kr": "[servantName 2300800](여성・문캔서) 장착 시, 자신의 보구 위력 30% UP&엑스트라 공격 카드 성능 50% UP&‘엑스트라 공격 시 스타를 10개 획득하는 상태’ 부여"
+      "kr": "[servantName 2300800](여성・문캔서) 장착 시 자신의 보구 위력 30% UP&엑스트라 공격 카드 성능 50% UP&‘엑스트라 공격 시 스타를 10개 획득하는 상태’ 부여"
     },
     "[servantName 2300900](ムーンキャンサー)装備時のみ、自身の宝具威力を30%アップ＆毎ターンNP5%獲得状態を付与＆毎ターンHP500回復状態を付与": {
       "jp": "[servantName 2300900](ムーンキャンサー)装備時のみ、自身の宝具威力を30%アップ＆毎ターンNP5%獲得状態を付与＆毎ターンHP500回復状態を付与",
@@ -1755,14 +1755,14 @@
       "cn": "[servantName 2800900](身披角色者)装备时,自身的宝具威力提升30%＆额外攻击指令卡性能提升100%",
       "tw": "[servantName 2800900](Pretender)裝備時，自身的寶具威力提升30%＆Extra Attack指令卡性能提升100%",
       "na": "When equipped on Phantasmoon:\n Increases own NP damage by 30%.\n Increases own Extra Attack performance by 100%.",
-      "kr": "[servantName 2800900](프리텐더) 장착 시, 자신의 보구 위력 30% UP&엑스트라 공격 카드 성능 100% UP"
+      "kr": "[servantName 2800900](프리텐더) 장착 시 자신의 보구 위력 30% UP&엑스트라 공격 카드 성능 100% UP"
     },
     "[servantName 2801000](プリテンダー)装備時のみ、自身の宝具威力を30%アップ＆「クリティカル攻撃時に〔罪の刻印〕状態を1つ消費して自身の攻撃力を10%アップ(3ターン)する状態」を付与": {
       "jp": "[servantName 2801000](プリテンダー)装備時のみ、自身の宝具威力を30%アップ＆「クリティカル攻撃時に〔罪の刻印〕状態を1つ消費して自身の攻撃力を10%アップ(3ターン)する状態」を付与",
       "cn": "[servantName 2801000](身披角色者)装备时,自身的宝具威力提升30%＆付与「暴击攻击时消耗1个〔罪之刻印〕状态,自身的攻击力提升10%(3回合)」的状态",
       "tw": "[servantName 2801000](Pretender)裝備時，自身的寶具威力提升30%＆賦予「爆擊攻擊時消耗1個〔罪之刻印〕狀態，自身的攻擊力提升10%(3回合)」的狀態",
       "na": "When equipped on Dante Alighieri:\n Increases own NP damage by 30%.\n Grants self Buff-On-Attack buff.\n( Removes own one latest  Brand of Sin status when critical attacking.\nIf successfully removed  Brand of Sin status,  increases own attack by 10% for 3 turns.)",
-      "kr": "[servantName 2801000](프리텐더) 장착 시, 자신의 보구 위력 30% UP&‘크리티컬 공격 시 [죄의 각인] 상태를 1개 소비하여 자신의 공격력을 10% UP(3턴)하는 상태’ 부여"
+      "kr": "[servantName 2801000](프리텐더) 장착 시 자신의 보구 위력 30% UP&‘크리티컬 공격 시 [죄의 각인] 상태를 1개 소비하여 자신의 공격력을 10% UP(3턴)하는 상태’ 부여"
     },
     "[servantName 2801100](プリテンダー)装備時のみ、自身の宝具威力を30%アップ＆「通常攻撃時のダメージ前にクリティカル威力を10%アップ(3ターン)＆呪い状態を付与(200ダメージ・3ターン)【デメリット】する状態」を付与": {
       "jp": "[servantName 2801100](プリテンダー)装備時のみ、自身の宝具威力を30%アップ＆「通常攻撃時のダメージ前にクリティカル威力を10%アップ(3ターン)＆呪い状態を付与(200ダメージ・3ターン)【デメリット】する状態」を付与",
@@ -1972,21 +1972,21 @@
       "cn": "[servantName 305600](枪兵)装备时,付与自身每回合获得8个暴击星的状态＋自身在场时,付与己方全体对〔秩序〕10%的特攻状态",
       "tw": "[servantName 305600](Lancer)裝備時，賦予自身每回合獲得8個爆擊星的狀態＋自身在場時，賦予我方全體對〔秩序〕10%的特攻狀態",
       "na": "Gain 8 C. Stars each turn for yourself only if [servantName 305600] (Lancer) is equipped with this Craft Essence + Apply 10% Special Attack [Lawful] for all allies when you are on the field",
-      "kr": "[servantName 305600](랜서) 장착 시, 자신에게 매 턴 스타 8개 획득 상태 부여 + 자신이 필드에 있는 동안, 아군 전체에게 [질서] 특공 상태 10% 부여"
+      "kr": "[servantName 305600](랜서) 장착 시 자신에게 매 턴 스타 8개 획득 상태 부여 + 자신이 필드에 있는 동안, 아군 전체에게 [질서] 특공 상태 10% 부여"
     },
     "[servantName 305700](ランサー)装備時のみ、自身の宝具威力を30%アップ＆「クリティカル攻撃時のダメージ前に毒状態(500ダメージ・5ターン)を付与する状態」を付与": {
       "jp": "[servantName 305700](ランサー)装備時のみ、自身の宝具威力を30%アップ＆「クリティカル攻撃時のダメージ前に毒状態(500ダメージ・5ターン)を付与する状態」を付与",
       "cn": "[servantName 305700](枪兵)装备时,自身的宝具威力提升30%＆付与「暴击攻击造成伤害前付与毒状态(500伤害·5回合)的状态」",
       "tw": "[servantName 305700](Lancer)裝備時，自身的寶具威力提升30%＆賦予「爆擊攻擊造成傷害前賦予毒狀態(500傷害．5回合)的狀態」",
       "na": "When equipped on Biscione:\n Increases own NP damage by 30%.\n Grants self Debuff-On-Attack buff.\n( Inflicts Poison with 500 damage for 5 turns to the enemy when critical attacking.)",
-      "kr": "[servantName 305700](랜서) 장착 시, 자신의 보구 위력 30% UP&‘크리티컬 공격 시 대미지 전에 독 상태(500 대미지・5턴)를 부여하는 상태’ 부여"
+      "kr": "[servantName 305700](랜서) 장착 시 자신의 보구 위력 30% UP&‘크리티컬 공격 시 대미지 전에 독 상태(500 대미지・5턴)를 부여하는 상태’ 부여"
     },
     "[servantName 305800](ランサー)装備時のみ、自身がフィールドにいる間、味方全体に〔悪〕特攻状態を15%付与＆〔魔性〕特攻状態を15%付与": {
       "jp": "[servantName 305800](ランサー)装備時のみ、自身がフィールドにいる間、味方全体に〔悪〕特攻状態を15%付与＆〔魔性〕特攻状態を15%付与",
       "cn": "[servantName 305800](枪兵)装备,且自身在场时,付与己方全体对〔恶〕15%的特攻状态＆对〔魔性〕15%的特攻状态",
       "tw": "阿育王(Lancer)裝備，且自身在場時，賦予我方全體對〔惡〕15%的特攻狀態＆賦予對〔魔性〕15%的特攻狀態",
       "na": "Apply 15% Special Attack [Evil] & 15% Special Attack [Demonic] to all allies only if [servantName 305800] (Lancer) is equipped with this Craft Essence when he is on the field",
-      "kr": "[servantName 305800](랜서) 장착 시, 자신이 필드에 있는 동안 아군 전체에게 [악] 특공 상태 15% 부여&[마성] 특공 상태 15% 부여"
+      "kr": "[servantName 305800](랜서) 장착 시 자신이 필드에 있는 동안 아군 전체에게 [악] 특공 상태 15% 부여&[마성] 특공 상태 15% 부여"
     },
     "[servantName 305900](ランサー)装備時のみ、自身の宝具威力を30%アップ＆「ターン終了時に自身のHPを1000回復する状態<「痛飲する者」「神々の王」の効果対象となる>」を付与(3回)": {
       "jp": "[servantName 305900](ランサー)装備時のみ、自身の宝具威力を30%アップ＆「ターン終了時に自身のHPを1000回復する状態<「痛飲する者」「神々の王」の効果対象となる>」を付与(3回)",
@@ -5318,7 +5318,7 @@
       "cn": "〔剑士〕职阶的从者装备时,关卡通关时获得的御主经验增加20%",
       "tw": "〔Saber〕職階的從者裝備時，關卡通關時獲得的御主經驗提升20%",
       "na": "Increase the amount of Master EXP gained by 20% when a quest is cleared only if equipped by a [Saber] Class Servant",
-      "kr": "[세이버] 클래스의 서번트 장착 시, 퀘스트 클리어 시 얻는 마스터 EXP 20% 증가"
+      "kr": "[세이버] 클래스 서번트 장착 시 퀘스트 클리어 시에 얻는 마스터 EXP 20% 증가"
     },
     "〔ドローン系〕〔ホムンクルス系〕〔オートマタ系〕の追加出現率アップ": {
       "jp": "〔ドローン系〕〔ホムンクルス系〕〔オートマタ系〕の追加出現率アップ",
@@ -11590,14 +11590,14 @@
       "cn": "关卡通关时获得的〔秩序的女性〕的牵绊点数增加20%[最大解放]",
       "tw": "關卡通關時〔秩序的女性〕獲得的羈絆值提升20%[最大解放]",
       "na": "Increase Bond gained by 20% when completing quests for [Lawful] Female Servants [MAX]",
-      "kr": "퀘스트 클리어 시 얻는 [질서의 여성] 특성의 인연 포인트 20% 증가[최대해방]"
+      "kr": "퀘스트 클리어 시 얻는 [질서 특성인 여성 서번트]의 인연 포인트 20% 증가[최대해방]"
     },
     "クエストクリア時に得られる〔秩序の女性〕の絆を4%増やす": {
       "jp": "クエストクリア時に得られる〔秩序の女性〕の絆を4%増やす",
       "cn": "关卡通关时获得的〔秩序的女性〕的牵绊点数增加4%",
       "tw": "關卡通關時〔秩序的女性〕獲得的羈絆值提升4%",
       "na": "Increase Bond gained by 4% when completing quests for [Lawful] Female Servants",
-      "kr": "퀘스트 클리어 시 얻는 [질서의 여성] 특성의 인연 포인트 4% 증가"
+      "kr": "퀘스트 클리어 시 얻는 [질서 특성인 여성 서번트]의 인연 포인트 4% 증가"
     },
     "クエストクリア時に得られる〔霊衣を持つ者〕の絆を20%増やす[最大解放]": {
       "jp": "クエストクリア時に得られる〔霊衣を持つ者〕の絆を20%増やす[最大解放]",
@@ -25625,7 +25625,7 @@
       "cn": "立于剑士之巅者",
       "tw": "劍士之巔",
       "na": "The One Who Stands at the Summit of Sabers",
-      "kr": "검사의 정점에 서는 자"
+      "kr": "검사의 정점에 선 자"
     },
     "剣術無双・剣禅一如": {
       "jp": "剣術無双・剣禅一如",
@@ -28754,7 +28754,7 @@
       "cn": "己方全体的防御力提升(3回合)<过量充能时效果提升>＆付与被伤害减免状态(3回合)＋除自身以外的己方全体的攻击力提升(3回合)",
       "tw": "我方全體的防禦力提升(3回合)<Over Charge時效果提升>＆賦予被傷害減免狀態(3回合)＋除自身以外的我方全體的攻擊力提升(3回合)",
       "na": "Increase DEF (3 turns) <effect increases with Overcharge> & apply Incoming Damage Cut status (3 turns) for all allies + Increase ATK (3 turns) ▲ for all allies excluding yourself ",
-      "kr": "아군 전체 방어력 UP(3턴)<오버차지로 효과 UP>&받는 대미지 컷 상태를 부여(3턴) + 자신을 제외한 아군 전체 공격력 UP(3턴)"
+      "kr": "아군 전체의 방어력 UP(3턴)<오버차지로 효과 UP>&받는 대미지 컷 상태 부여(3턴) + 자신을 제외한 아군 전체의 공격력 UP(3턴)"
     },
     "味方全体の防御力をアップ(3ターン)<オーバーチャージで効果アップ>＆被ダメージカット状態を付与(3ターン)＆弱体無効状態を付与(1回・3ターン)＆攻撃力をアップ(3ターン)": {
       "jp": "味方全体の防御力をアップ(3ターン)<オーバーチャージで効果アップ>＆被ダメージカット状態を付与(3ターン)＆弱体無効状態を付与(1回・3ターン)＆攻撃力をアップ(3ターン)",
@@ -49124,7 +49124,7 @@
       "cn": "付与自身用技指令卡攻击时会给对象付与防御力降低(3回合)的状态(3回合)＆技指令卡的暴击星集中度提升(3回合)▲＋获得暴击星▲",
       "tw": "賦予自身用Arts指令卡攻擊時會給對象賦予防禦力下降(3回合)的狀態(3回合)＆Arts指令卡的爆擊星集中提升(3回合)▲＋獲得爆擊星▲",
       "na": "Decrease target enemy's DEF (3 turns) when attacking with your own Arts Cards (3 turns) & increase Arts Card C. Star Gather Rate (3 turns) for yourself ▲ + Gain C. Stars ▲",
-      "kr": "자신에게 아츠 카드로 공격 시 대상에게 방어력 DOWN(3턴) 부여하는 상태를 부여(3턴)&아츠 카드의 스타 집중도 UP(3턴)▲ + 스타 획득▲"
+      "kr": "자신에게 ‘아츠 카드로 공격 시 대상에게 방어력 DOWN(3턴)을 부여’하는 상태를 부여(3턴)&아츠 카드의 스타 집중도 UP(3턴)▲ + 스타 획득▲"
     },
     "自身にHPが少ないほど強化成功率がアップする状態を付与(1ターン)▲＆高確率で攻撃力をアップ(1ターン)<成功し続ける限り最大5回付与>▲ ＋ 敵単体に超強力な攻撃▲ ＋ スターを獲得<オーバーチャージで効果アップ>": {
       "jp": "自身にHPが少ないほど強化成功率がアップする状態を付与(1ターン)▲＆高確率で攻撃力をアップ(1ターン)<成功し続ける限り最大5回付与>▲ ＋ 敵単体に超強力な攻撃▲ ＋ スターを獲得<オーバーチャージで効果アップ>",
@@ -52316,7 +52316,7 @@
       "cn": "付与自身必中状态(3回合)＆宝具值增加▲＋获得暴击星",
       "tw": "賦予自身必中狀態(3回合)＆NP增加▲＋獲得爆擊星",
       "na": "Apply Sure Hit (3 turns) & increase NP Gauge ▲ for yourself + Gain C. Stars ",
-      "kr": "자신에게 3턴간 필중 상태 부여&NP 증가▲ + 스타 획득"
+      "kr": "자신에게 필중 상태 부여(3턴)&자신의 NP 증가▲ + 스타 획득"
     },
     "自身に必中状態を付与(3ターン)＆スター獲得": {
       "jp": "自身に必中状態を付与(3ターン)＆スター獲得",
