@@ -97342,5 +97342,263 @@
         "detail": "クエストクリア時に得られる魔術礼装EXPを50増やす"
       }
     ]
+  },
+  {
+    "id": 9409800,
+    "collection_no": 2725,
+    "name": "アーチ・スマイリング",
+    "original_name": "アーチ・スマイリング",
+    "type": "servantEquip",
+    "flag": "svtEquipEvent",
+    "rarity": 5,
+    "cost": 12,
+    "assets": {
+      "chara_graph": {
+        "9409800": "https://static.atlasacademy.io/JP/CharaGraph/9409800/9409800a.png"
+      },
+      "faces": {
+        "9409800": "https://static.atlasacademy.io/JP/Faces/f_94098000.png"
+      },
+      "equip_face": {
+        "9409800": "https://static.atlasacademy.io/JP/EquipFaces/f_94098000.png"
+      }
+    },
+    "atk_max": 1000,
+    "hp_max": 1600,
+    "skills": [
+      {
+        "id": 995505,
+        "name": "アーチ・スマイリング",
+        "original_name": "アーチ・スマイリング",
+        "detail": "自身に無敵状態(2回)を付与＆〔混沌〕特攻状態を25%付与"
+      },
+      {
+        "id": 995507,
+        "name": "ゴシックベルのドロップ獲得数アップ",
+        "original_name": "ゴシックベルのドロップ獲得数アップ",
+        "detail": "ゴシックベルのドロップ獲得数を1個増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】"
+      },
+      {
+        "id": 995506,
+        "name": "アーチ・スマイリング",
+        "original_name": "アーチ・スマイリング",
+        "detail": "自身に無敵状態(2回)を付与＆〔混沌〕特攻状態を30%付与[最大解放]"
+      },
+      {
+        "id": 995508,
+        "name": "ゴシックベルのドロップ獲得数アップ",
+        "original_name": "ゴシックベルのドロップ獲得数アップ",
+        "detail": "ゴシックベルのドロップ獲得数を2個増やす[最大解放]【『清麗の夜は仄かな淡雪のようで』イベント期間限定】"
+      }
+    ]
+  },
+  {
+    "id": 9409810,
+    "collection_no": 2726,
+    "name": "聖夜の一頁",
+    "original_name": "聖夜の一頁",
+    "type": "servantEquip",
+    "flag": "svtEquipEvent",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9409810": "https://static.atlasacademy.io/JP/CharaGraph/9409810/9409810a.png"
+      },
+      "faces": {
+        "9409810": "https://static.atlasacademy.io/JP/Faces/f_94098100.png"
+      },
+      "equip_face": {
+        "9409810": "https://static.atlasacademy.io/JP/EquipFaces/f_94098100.png"
+      }
+    },
+    "atk_max": 750,
+    "hp_max": 1200,
+    "skills": [
+      {
+        "id": 995509,
+        "name": "聖夜の一頁",
+        "original_name": "聖夜の一頁",
+        "detail": "自身に毎ターンNP4%獲得状態を付与＆Quickカード性能を3%アップ＆Artsカード性能を3%アップ＆宝具威力を3%アップ"
+      },
+      {
+        "id": 995511,
+        "name": "シェイドクッキーのドロップ獲得数アップ",
+        "original_name": "シェイドクッキーのドロップ獲得数アップ",
+        "detail": "シェイドクッキーのドロップ獲得数を1個増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】"
+      },
+      {
+        "id": 995510,
+        "name": "聖夜の一頁",
+        "original_name": "聖夜の一頁",
+        "detail": "自身に毎ターンNP5%獲得状態を付与＆Quickカード性能を5%アップ＆Artsカード性能を5%アップ＆宝具威力を5%アップ[最大解放]"
+      },
+      {
+        "id": 995512,
+        "name": "シェイドクッキーのドロップ獲得数アップ",
+        "original_name": "シェイドクッキーのドロップ獲得数アップ",
+        "detail": "シェイドクッキーのドロップ獲得数を2個増やす[最大解放]【『清麗の夜は仄かな淡雪のようで』イベント期間限定】"
+      }
+    ]
+  },
+  {
+    "id": 9409820,
+    "collection_no": 2727,
+    "name": "嗤う傍聴者",
+    "original_name": "嗤う傍聴者",
+    "type": "servantEquip",
+    "flag": "svtEquipEvent",
+    "rarity": 3,
+    "cost": 5,
+    "assets": {
+      "chara_graph": {
+        "9409820": "https://static.atlasacademy.io/JP/CharaGraph/9409820/9409820a.png"
+      },
+      "faces": {
+        "9409820": "https://static.atlasacademy.io/JP/Faces/f_94098200.png"
+      },
+      "equip_face": {
+        "9409820": "https://static.atlasacademy.io/JP/EquipFaces/f_94098200.png"
+      }
+    },
+    "atk_max": 1000,
+    "hp_max": 0,
+    "skills": [
+      {
+        "id": 995513,
+        "name": "嗤う傍聴者",
+        "original_name": "嗤う傍聴者",
+        "detail": "自身に〔秩序〕特攻状態を15%付与"
+      },
+      {
+        "id": 995515,
+        "name": "ノワールキャンドルのドロップ獲得数アップ",
+        "original_name": "ノワールキャンドルのドロップ獲得数アップ",
+        "detail": "ノワールキャンドルのドロップ獲得数を1個増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】"
+      },
+      {
+        "id": 995514,
+        "name": "嗤う傍聴者",
+        "original_name": "嗤う傍聴者",
+        "detail": "自身に〔秩序〕特攻状態を20%付与[最大解放]"
+      },
+      {
+        "id": 995516,
+        "name": "ノワールキャンドルのドロップ獲得数アップ",
+        "original_name": "ノワールキャンドルのドロップ獲得数アップ",
+        "detail": "ノワールキャンドルのドロップ獲得数を2個増やす[最大解放]【『清麗の夜は仄かな淡雪のようで』イベント期間限定】"
+      }
+    ]
+  },
+  {
+    "id": 9409830,
+    "collection_no": 2728,
+    "name": "白雪と共に",
+    "original_name": "白雪と共に",
+    "type": "servantEquip",
+    "flag": "svtEquipEventReward",
+    "rarity": 5,
+    "cost": 12,
+    "assets": {
+      "chara_graph": {
+        "9409830": "https://static.atlasacademy.io/JP/CharaGraph/9409830/9409830a.png"
+      },
+      "faces": {
+        "9409830": "https://static.atlasacademy.io/JP/Faces/f_94098300.png"
+      },
+      "equip_face": {
+        "9409830": "https://static.atlasacademy.io/JP/EquipFaces/f_94098300.png"
+      }
+    },
+    "atk_max": 1000,
+    "hp_max": 1600,
+    "skills": [
+      {
+        "id": 995517,
+        "name": "白雪と共に",
+        "original_name": "白雪と共に",
+        "detail": "自身のBusterカード性能を8%アップ＆〔毒〕特攻状態を15%付与＆NPを30%チャージした状態でバトルを開始する"
+      },
+      {
+        "id": 995519,
+        "name": "わるい子くつしたのドロップ獲得数アップ",
+        "original_name": "わるい子くつしたのドロップ獲得数アップ",
+        "detail": "わるい子くつしたのドロップ獲得数を1個増やす【『清麗の夜は仄かな淡雪のようで』イベント期間限定】"
+      },
+      {
+        "id": 995518,
+        "name": "白雪と共に",
+        "original_name": "白雪と共に",
+        "detail": "自身のBusterカード性能を10%アップ＆〔毒〕特攻状態を20%付与＆NPを50%チャージした状態でバトルを開始する[最大解放]"
+      },
+      {
+        "id": 995520,
+        "name": "わるい子くつしたのドロップ獲得数アップ",
+        "original_name": "わるい子くつしたのドロップ獲得数アップ",
+        "detail": "わるい子くつしたのドロップ獲得数を2個増やす[最大解放]【『清麗の夜は仄かな淡雪のようで』イベント期間限定】"
+      }
+    ]
+  },
+  {
+    "id": 9312720,
+    "collection_no": 2729,
+    "name": "背を押してくれたもの",
+    "original_name": "背を押してくれたもの",
+    "type": "servantEquip",
+    "flag": "svtEquipFriendShip",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9312720": "https://static.atlasacademy.io/JP/CharaGraph/9312720/9312720a.png"
+      },
+      "faces": {
+        "9312720": "https://static.atlasacademy.io/JP/Faces/f_93127200.png"
+      },
+      "equip_face": {
+        "9312720": "https://static.atlasacademy.io/JP/EquipFaces/f_93127200.png"
+      }
+    },
+    "atk_max": 100,
+    "hp_max": 100,
+    "skills": [
+      {
+        "id": 995521,
+        "name": "背を押してくれたもの",
+        "original_name": "背を押してくれたもの",
+        "detail": "[servantName 306500](ランサー)装備時のみ、自身がフィールドにいる間、味方全体の宝具威力を10%アップ＆〔混沌〕特攻状態を15%付与"
+      }
+    ]
+  },
+  {
+    "id": 9312730,
+    "collection_no": 2730,
+    "name": "悪い子用プレゼント袋",
+    "original_name": "悪い子用プレゼント袋",
+    "type": "servantEquip",
+    "flag": "svtEquipFriendShip",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9312730": "https://static.atlasacademy.io/JP/CharaGraph/9312730/9312730a.png"
+      },
+      "faces": {
+        "9312730": "https://static.atlasacademy.io/JP/Faces/f_93127300.png"
+      },
+      "equip_face": {
+        "9312730": "https://static.atlasacademy.io/JP/EquipFaces/f_93127300.png"
+      }
+    },
+    "atk_max": 100,
+    "hp_max": 100,
+    "skills": [
+      {
+        "id": 995522,
+        "name": "悪い子用プレゼント袋",
+        "original_name": "悪い子用プレゼント袋",
+        "detail": "[servantName 506100](キャスター)装備時のみ、自身に毎ターンスター8個獲得状態を付与 ＋ 自身がフィールドにいる間、味方全体に〔秩序〕特攻状態を8%付与＆〔善〕特攻状態を8%付与"
+      }
+    ]
   }
 ]
