@@ -117347,7 +117347,9 @@
           "3": "https://static.atlasacademy.io/JP/CharaGraph/506100/506100b@1.png",
           "4": "https://static.atlasacademy.io/JP/CharaGraph/506100/506100b@2.png"
         },
-        "costume": {},
+        "costume": {
+          "506130": "https://static.atlasacademy.io/JP/CharaGraph/506130/506130a.png"
+        },
         "transform_group": {}
       },
       "faces": {
@@ -117357,7 +117359,9 @@
           "3": "https://static.atlasacademy.io/JP/Faces/f_5061002.png",
           "4": "https://static.atlasacademy.io/JP/Faces/f_5061003.png"
         },
-        "costume": {},
+        "costume": {
+          "506130": "https://static.atlasacademy.io/JP/Faces/f_5061300.png"
+        },
         "transform_group": {}
       },
       "commands": {
@@ -117366,7 +117370,9 @@
           "2": "https://static.atlasacademy.io/JP/Servants/Commands/506100/card_servant_2.png",
           "3": "https://static.atlasacademy.io/JP/Servants/Commands/506100/card_servant_3.png"
         },
-        "costume": {},
+        "costume": {
+          "506130": "https://static.atlasacademy.io/JP/Servants/Commands/506100/card_servant_11.png"
+        },
         "transform_group": {}
       },
       "status": {
@@ -117375,7 +117381,9 @@
           "2": "https://static.atlasacademy.io/JP/Servants/Status/506100/status_servant_2.png",
           "3": "https://static.atlasacademy.io/JP/Servants/Status/506100/status_servant_3.png"
         },
-        "costume": {},
+        "costume": {
+          "506130": "https://static.atlasacademy.io/JP/Servants/Status/506100/status_servant_11.png"
+        },
         "transform_group": {}
       }
     },
@@ -117395,7 +117403,9 @@
           3,
           4
         ],
-        "costumes": []
+        "costumes": [
+          506130
+        ]
       }
     ],
     "skills": [
@@ -117424,7 +117434,9 @@
           3,
           4
         ],
-        "costumes": []
+        "costumes": [
+          506130
+        ]
       },
       {
         "id": 2742450,
@@ -117450,7 +117462,9 @@
           3,
           4
         ],
-        "costumes": []
+        "costumes": [
+          506130
+        ]
       },
       {
         "id": 2743650,
@@ -117475,7 +117489,9 @@
           3,
           4
         ],
-        "costumes": []
+        "costumes": [
+          506130
+        ]
       }
     ],
     "append_passives": [
@@ -117535,7 +117551,21 @@
         }
       }
     ],
-    "costumes": [],
+    "costumes": [
+      {
+        "battle_chara_id": 506130,
+        "costume_id": 11,
+        "ascensions": [],
+        "skill_ids": [
+          2741550,
+          2742450,
+          2743650
+        ],
+        "np_ids": [
+          506101
+        ]
+      }
+    ],
     "alternate_forms_id": []
   }
 ]
