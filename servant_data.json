@@ -189,7 +189,8 @@
         ],
         "np_ids": [
           505701
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": [
@@ -401,7 +402,8 @@
           2694851,
           2099451
         ],
-        "np_ids": []
+        "np_ids": [],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": [
@@ -1552,7 +1554,8 @@
           800101,
           800104,
           800108
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 800140,
@@ -1569,6 +1572,10 @@
           800105,
           800106,
           800108
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       },
       {
@@ -1586,6 +1593,10 @@
           800105,
           800106,
           800108
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       },
       {
@@ -1600,7 +1611,8 @@
         "np_ids": [
           800108,
           800196
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 800160,
@@ -1616,7 +1628,8 @@
           800101,
           800104,
           800108
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 800170,
@@ -1632,7 +1645,8 @@
           800101,
           800104,
           800108
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 800190,
@@ -1646,6 +1660,10 @@
         "np_ids": [
           800107,
           800108
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       },
       {
@@ -1660,7 +1678,8 @@
         "np_ids": [
           800108,
           800197
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 800210,
@@ -1674,6 +1693,10 @@
         "np_ids": [
           800107,
           800108
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       }
     ],
@@ -2016,6 +2039,9 @@
         "np_ids": [
           100101,
           100102
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -2311,7 +2337,8 @@
         ],
         "np_ids": [
           100201
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -2926,6 +2953,9 @@
         "np_ids": [
           100501,
           100502
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -2943,7 +2973,8 @@
         "np_ids": [
           100501,
           100502
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 100550,
@@ -2960,6 +2991,9 @@
         "np_ids": [
           100501,
           100502
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -3277,6 +3311,9 @@
         "np_ids": [
           100801,
           100802
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -3867,7 +3904,8 @@
         "np_ids": [
           101801,
           101802
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -4785,6 +4823,9 @@
           200102,
           200197,
           200198
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -5323,7 +5364,8 @@
         ],
         "np_ids": [
           200301
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -5850,7 +5892,8 @@
         "np_ids": [
           201201,
           201202
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -7885,6 +7928,9 @@
         "np_ids": [
           400101,
           400102
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -8345,7 +8391,8 @@
         "np_ids": [
           400801,
           400802
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -8932,7 +8979,8 @@
         "np_ids": [
           401401,
           401402
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -11862,7 +11910,8 @@
         "np_ids": [
           502101,
           502102
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -13190,6 +13239,9 @@
         "np_ids": [
           601201,
           601202
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -15113,7 +15165,8 @@
         "np_ids": [
           700601,
           700602
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -16438,6 +16491,9 @@
         ],
         "np_ids": [
           701301
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -17028,7 +17084,8 @@
         "np_ids": [
           701601,
           701602
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -17342,7 +17399,8 @@
         "np_ids": [
           900101,
           900102
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -19823,7 +19881,8 @@
         "np_ids": [
           102701,
           102702
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -20368,7 +20427,8 @@
         "np_ids": [
           301301,
           301302
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -21628,7 +21688,8 @@
         "np_ids": [
           600501,
           600502
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -21953,7 +22014,8 @@
         "np_ids": [
           100901,
           100902
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 100940,
@@ -21969,7 +22031,8 @@
         "np_ids": [
           100901,
           100902
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -22828,7 +22891,8 @@
         "np_ids": [
           501001,
           501002
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -23418,6 +23482,9 @@
         "np_ids": [
           600701,
           600702
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -24010,7 +24077,8 @@
         "np_ids": [
           201501,
           201502
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -24344,7 +24412,8 @@
         "np_ids": [
           300401,
           300402
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 300440,
@@ -24360,6 +24429,9 @@
         "np_ids": [
           300401,
           300402
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -24376,7 +24448,8 @@
         "np_ids": [
           300401,
           300402
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -24718,6 +24791,9 @@
         "np_ids": [
           601801,
           601802
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -26148,6 +26224,9 @@
         "np_ids": [
           102801,
           102802
+        ],
+        "appearance_ascensions": [
+          1
         ]
       },
       {
@@ -26164,6 +26243,9 @@
         "np_ids": [
           102801,
           102802
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -26180,6 +26262,10 @@
         "np_ids": [
           102801,
           102802
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       }
     ],
@@ -26770,6 +26856,9 @@
         "np_ids": [
           900201,
           900202
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -27053,7 +27142,8 @@
         "np_ids": [
           400401,
           400402
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -27585,7 +27675,8 @@
         "np_ids": [
           1100201,
           1100202
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -28142,6 +28233,9 @@
         "np_ids": [
           702001,
           702002
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -28496,7 +28590,8 @@
         "np_ids": [
           401301,
           401302
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 401340,
@@ -28513,7 +28608,8 @@
         "np_ids": [
           401301,
           401302
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -28797,7 +28893,8 @@
         "np_ids": [
           502301,
           502302
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -30343,6 +30440,9 @@
         "np_ids": [
           1100301,
           1100302
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -31893,7 +31993,8 @@
         "np_ids": [
           602101,
           602102
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -33137,7 +33238,8 @@
         "np_ids": [
           601901,
           601902
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -33930,7 +34032,8 @@
         "np_ids": [
           501201,
           501202
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -34185,7 +34288,8 @@
         "np_ids": [
           102001,
           102002
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -34470,7 +34574,8 @@
         "np_ids": [
           200801,
           200802
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -34764,7 +34869,8 @@
         "np_ids": [
           100701,
           100702
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 100740,
@@ -34779,7 +34885,8 @@
         "np_ids": [
           100701,
           100702
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -35091,7 +35198,8 @@
         "np_ids": [
           600901,
           600902
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -35633,7 +35741,8 @@
         "np_ids": [
           101201,
           101202
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 101240,
@@ -35648,6 +35757,9 @@
         "np_ids": [
           101201,
           101202
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -38035,7 +38147,8 @@
         "np_ids": [
           502801,
           502802
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -39774,6 +39887,9 @@
         "np_ids": [
           300801,
           300802
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -40318,7 +40434,8 @@
         "np_ids": [
           501801,
           501802
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -41374,7 +41491,8 @@
         ],
         "np_ids": [
           500801
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 500840,
@@ -41388,6 +41506,9 @@
         ],
         "np_ids": [
           500801
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -42526,6 +42647,9 @@
         "np_ids": [
           202300,
           202301
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -43336,7 +43460,8 @@
         "np_ids": [
           602601,
           602602
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -43678,6 +43803,9 @@
         "np_ids": [
           102901,
           102902
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -43990,7 +44118,8 @@
         "np_ids": [
           702501,
           702502
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -44837,6 +44966,9 @@
         "np_ids": [
           1000101,
           1000102
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -46515,6 +46647,9 @@
         "np_ids": [
           702700,
           702701
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -47315,7 +47450,8 @@
         "np_ids": [
           702801,
           702802
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -49394,7 +49530,8 @@
         ],
         "np_ids": [
           303001
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -50982,6 +51119,9 @@
         "np_ids": [
           603101,
           603102
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -50998,6 +51138,10 @@
         "np_ids": [
           603101,
           603102
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       }
     ],
@@ -52782,7 +52926,8 @@
         "np_ids": [
           303201,
           303202
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -55219,7 +55364,8 @@
         "np_ids": [
           402901,
           402902
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -55970,6 +56116,9 @@
         ],
         "np_ids": [
           1000701
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -56263,7 +56412,8 @@
         "np_ids": [
           603301,
           603302
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 603340,
@@ -56278,7 +56428,8 @@
         "np_ids": [
           603301,
           603302
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -57060,7 +57211,8 @@
         "np_ids": [
           103301,
           103302
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -58645,6 +58797,9 @@
         ],
         "np_ids": [
           2300201
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -58659,6 +58814,10 @@
         ],
         "np_ids": [
           2300201
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       }
     ],
@@ -60296,7 +60455,8 @@
         ],
         "np_ids": [
           103601
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -61738,7 +61898,8 @@
         ],
         "np_ids": [
           900701
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 900740,
@@ -61751,7 +61912,8 @@
         ],
         "np_ids": [
           900701
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -62278,6 +62440,9 @@
         "np_ids": [
           603601,
           603602
+        ],
+        "appearance_ascensions": [
+          1
         ]
       },
       {
@@ -62293,6 +62458,9 @@
         "np_ids": [
           603601,
           603602
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -63081,7 +63249,8 @@
         ],
         "np_ids": [
           1000901
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 1000940,
@@ -63097,7 +63266,8 @@
         ],
         "np_ids": [
           1000901
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -64948,7 +65118,8 @@
         ],
         "np_ids": [
           703301
-        ]
+        ],
+        "appearance_ascensions": []
       },
       {
         "battle_chara_id": 703340,
@@ -64961,7 +65132,8 @@
         ],
         "np_ids": [
           703301
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -65462,7 +65634,8 @@
         ],
         "np_ids": [
           504301
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -66217,7 +66390,8 @@
         ],
         "np_ids": [
           303801
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -66483,6 +66657,9 @@
         ],
         "np_ids": [
           403501
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -67436,7 +67613,8 @@
         ],
         "np_ids": [
           403401
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -68339,7 +68517,8 @@
         "np_ids": [
           703601,
           703602
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -69450,6 +69629,9 @@
         ],
         "np_ids": [
           304001
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -69960,7 +70142,8 @@
           1100901,
           1100997,
           1100998
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -71103,7 +71286,8 @@
         ],
         "np_ids": [
           403901
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -72097,6 +72281,9 @@
         "np_ids": [
           403801,
           403802
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -72111,6 +72298,10 @@
         "np_ids": [
           403801,
           403802
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       },
       {
@@ -72125,7 +72316,8 @@
         "np_ids": [
           403801,
           403802
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -75691,6 +75883,9 @@
         ],
         "np_ids": [
           104401
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -75705,6 +75900,9 @@
         ],
         "np_ids": [
           104401
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -75941,6 +76139,9 @@
         ],
         "np_ids": [
           204101
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -76438,6 +76639,9 @@
         ],
         "np_ids": [
           403701
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -76674,7 +76878,8 @@
         ],
         "np_ids": [
           1001001
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -76939,6 +77144,9 @@
         ],
         "np_ids": [
           104701
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -77175,7 +77383,8 @@
         ],
         "np_ids": [
           104601
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -77439,7 +77648,8 @@
         ],
         "np_ids": [
           304601
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -78585,7 +78795,8 @@
         "np_ids": [
           901101,
           901102
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -79491,7 +79702,8 @@
         ],
         "np_ids": [
           704001
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -79952,6 +80164,9 @@
         "np_ids": [
           204301,
           204302
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -80264,6 +80479,9 @@
         ],
         "np_ids": [
           304801
+        ],
+        "appearance_ascensions": [
+          1
         ]
       },
       {
@@ -80280,6 +80498,9 @@
         ],
         "np_ids": [
           304801
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -80296,6 +80517,10 @@
         ],
         "np_ids": [
           304802
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       }
     ],
@@ -80532,7 +80757,8 @@
         ],
         "np_ids": [
           304701
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -80768,6 +80994,9 @@
         ],
         "np_ids": [
           604201
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -81218,6 +81447,9 @@
         ],
         "np_ids": [
           2800101
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -81231,7 +81463,8 @@
         ],
         "np_ids": [
           2800101
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -86865,6 +87098,9 @@
         ],
         "np_ids": [
           105201
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -87532,6 +87768,9 @@
         "np_ids": [
           901301,
           901302
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -89457,7 +89696,8 @@
         ],
         "np_ids": [
           704301
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -89899,7 +90139,8 @@
         ],
         "np_ids": [
           901401
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -90341,7 +90582,8 @@
         ],
         "np_ids": [
           604501
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -90577,7 +90819,8 @@
         ],
         "np_ids": [
           604401
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -90813,7 +91056,8 @@
         ],
         "np_ids": [
           604301
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -91512,7 +91756,8 @@
         ],
         "np_ids": [
           901501
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -93033,6 +93278,9 @@
         ],
         "np_ids": [
           604701
+        ],
+        "appearance_ascensions": [
+          2
         ]
       },
       {
@@ -93046,6 +93294,9 @@
         ],
         "np_ids": [
           604701
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -93534,6 +93785,9 @@
         ],
         "np_ids": [
           2501101
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -93976,6 +94230,9 @@
         ],
         "np_ids": [
           204701
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -96735,6 +96992,9 @@
         ],
         "np_ids": [
           1101601
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -97831,6 +98091,9 @@
         ],
         "np_ids": [
           2501301
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -101017,6 +101280,10 @@
         ],
         "np_ids": [
           605001
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       }
     ],
@@ -102771,6 +103038,9 @@
         ],
         "np_ids": [
           2300901
+        ],
+        "appearance_ascensions": [
+          1
         ]
       },
       {
@@ -102784,6 +103054,9 @@
         ],
         "np_ids": [
           2300901
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -104492,7 +104765,8 @@
         ],
         "np_ids": [
           1001801
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -104747,6 +105021,9 @@
         "np_ids": [
           205301,
           205302
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -105016,7 +105293,8 @@
         ],
         "np_ids": [
           305601
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -106723,6 +107001,9 @@
         ],
         "np_ids": [
           2801001
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -107577,6 +107858,9 @@
         ],
         "np_ids": [
           2801101
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -108105,6 +108389,9 @@
         ],
         "np_ids": [
           4000101
+        ],
+        "appearance_ascensions": [
+          2
         ]
       }
     ],
@@ -108957,6 +109244,9 @@
         "np_ids": [
           2301101,
           2301198
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -110017,7 +110307,8 @@
         ],
         "np_ids": [
           605101
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -110459,7 +110750,8 @@
         ],
         "np_ids": [
           306101
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -110695,7 +110987,8 @@
         ],
         "np_ids": [
           106401
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
@@ -112452,6 +112745,9 @@
         ],
         "np_ids": [
           306401
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -115795,6 +116091,10 @@
         ],
         "np_ids": [
           2801301
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       }
     ],
@@ -116855,6 +117155,10 @@
         ],
         "np_ids": [
           705501
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       }
     ],
@@ -117091,6 +117395,10 @@
         ],
         "np_ids": [
           2501701
+        ],
+        "appearance_ascensions": [
+          3,
+          4
         ]
       }
     ],
@@ -117327,6 +117635,9 @@
         ],
         "np_ids": [
           306501
+        ],
+        "appearance_ascensions": [
+          1
         ]
       }
     ],
@@ -117563,7 +117874,8 @@
         ],
         "np_ids": [
           506101
-        ]
+        ],
+        "appearance_ascensions": []
       }
     ],
     "alternate_forms_id": []
