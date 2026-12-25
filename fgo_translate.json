@@ -1754,7 +1754,7 @@
       "jp": "[servantName 2800900](プリテンダー)装備時のみ、自身の宝具威力を30%アップ＆Extra Attackカード性能を100%アップ",
       "cn": "[servantName 2800900](身披角色者)装备时,自身的宝具威力提升30%＆额外攻击指令卡性能提升100%",
       "tw": "[servantName 2800900](Pretender)裝備時，自身的寶具威力提升30%＆Extra Attack指令卡性能提升100%",
-      "na": "When equipped on Phantasmoon:\n Increases own NP damage by 30%.\n Increases own Extra Attack performance by 100%.",
+      "na": "Increase NP Strength by 30% & Extra Attack Card effectiveness by 100% for yourself only if [servantName 2800900] (Pretender) is equipped with this Craft Essence",
       "kr": "[servantName 2800900](프리텐더) 장착 시 자신의 보구 위력 30% UP&엑스트라 공격 카드 성능 100% UP"
     },
     "[servantName 2801000](プリテンダー)装備時のみ、自身の宝具威力を30%アップ＆「クリティカル攻撃時に〔罪の刻印〕状態を1つ消費して自身の攻撃力を10%アップ(3ターン)する状態」を付与": {
@@ -4246,14 +4246,14 @@
       "jp": "『スペース・ファンタズムーン』において、自身の攻撃の威力を100%アップ【『スペース・ファンタズムーン』イベント期間限定】",
       "cn": "在『Space Phantasmoon』中,自身的攻击威力提升100%【『Space Phantasmoon』活动限定】",
       "tw": "在『Space Phantasmoon』中，自身的攻擊威力提升100%【『Space Phantasmoon』活動限定】",
-      "na": "Increase ATK Strength by 100% for yourself in \"Space Phantasmoon\" [Event Only]",
+      "na": "Increase ATK Strength by 100% in \"Space Phantasmoon\" for yourself [Event Only]",
       "kr": "“스페이스 판타즈문”에서, 자신의 공격 위력 100% UP[“스페이스 판타즈문” 이벤트 기간 한정]"
     },
     "『スペース・ファンタズムーン』において、自身の攻撃の威力を200%アップ[最大解放]【『スペース・ファンタズムーン』イベント期間限定】": {
       "jp": "『スペース・ファンタズムーン』において、自身の攻撃の威力を200%アップ[最大解放]【『スペース・ファンタズムーン』イベント期間限定】",
       "cn": "在『Space Phantasmoon』中,自身的攻击威力提升200%[最大解放]【『Space Phantasmoon』活动限定】",
       "tw": "在『Space Phantasmoon』中，自身的攻擊威力提升200%[最大解放]【『Space Phantasmoon』活動限定】",
-      "na": "Increase ATK Strength by 200% [MAX] for yourself in \"Space Phantasmoon\" [Event Only]",
+      "na": "Increase ATK Strength by 200% in \"Space Phantasmoon\" for yourself [MAX] [Event Only]",
       "kr": "“스페이스 판타즈문”에서, 자신의 공격 위력 200% UP[최대해방][“스페이스 판타즈문” 이벤트 기간 한정]"
     },
     "『セイバーウォーズ２ ～始まりの宇宙へ～』において、味方全体<控え含む>の攻撃の威力を100%アップ ＋ アルトリウムのドロップ獲得数を2個増やす[最大解放]【『セイバーウォーズ２ ～始まりの宇宙へ～』イベント期間限定】": {
@@ -14921,7 +14921,7 @@
       "jp": "スターを獲得 ＋ 味方単体のスター集中度をアップ(3ターン)＆毎ターンスター獲得状態を付与(3ターン) ＋ 味方全体の攻撃力をアップ(3ターン)＆クリティカル威力をアップ(3ターン)",
       "cn": "获得暴击星＋己方单体的暴击星集中度提升(3回合)＆付与每回合获得暴击星的状态(3回合)＋己方全体的攻击力提升(3回合)＆暴击威力提升(3回合)",
       "tw": "獲得爆擊星＋我方單體的爆擊星集中提升(3回合)＆賦予每回合獲得爆擊星的狀態(3回合)＋我方全體的攻擊力提升(3回合)＆爆擊威力提升(3回合)",
-      "na": "Gain C. Stars + Increase C. Star Gather Rate (3 turns) & Gain C. Stars each turn (3 turns) for a single ally + Increase ATK (3 turns) & Critical Strength (3 turns) for all allies",
+      "na": "Gain C. Stars + Increase C. Star Gather Rate (3 turns) & gain C. Stars each turn (3 turns) for a single ally + Increase ATK (3 turns) & Critical Strength (3 turns) for all allies",
       "kr": "스타 획득 + 아군 한 명의 스타 집중도 UP(3턴)&매 턴 스타 획득 상태 부여(3턴) + 아군 전체의 공격력 UP(3턴)&크리티컬 위력 UP(3턴)"
     },
     "スターを獲得 ＋ 自身に毎ターンスター獲得状態を付与(3ターン)＆弱体無効状態を付与(3ターン)＆クリティカル威力をアップ(3ターン)": {
@@ -15299,63 +15299,63 @@
       "jp": "スペムンぬいのドロップ獲得数を1個増やす【『スペース・ファンタズムーン』イベント期間限定】",
       "cn": "空月玩偶的掉落获得数增加1个【『Space Phantasmoon』活动限定】",
       "tw": "Spamoon玩偶的掉落獲得數增加1個【『Space Phantasmoon』活動限定】",
-      "na": "Increase SPM Doll amount per drop by 1 [Event Only]",
+      "na": "Increase Spacemoon Plushie amount per drop by 1 [Event Only]",
       "kr": "스페문 인형의 획득 개수 1개 증가[“스페이스 판타즈문” 이벤트 기간 한정]"
     },
     "スペムンぬいのドロップ獲得数を2個増やす[最大解放]【『スペース・ファンタズムーン』イベント期間限定】": {
       "jp": "スペムンぬいのドロップ獲得数を2個増やす[最大解放]【『スペース・ファンタズムーン』イベント期間限定】",
       "cn": "空月玩偶的掉落获得数增加2个[最大解放]【『Space Phantasmoon』活动限定】",
       "tw": "Spamoon玩偶的掉落獲得數增加2個[最大解放]【『Space Phantasmoon』活動限定】",
-      "na": "Increase SPM Doll amount per drop by 2 [MAX] [Event Only]",
+      "na": "Increase Spacemoon Plushie amount per drop by 2 [MAX] [Event Only]",
       "kr": "스페문 인형의 획득 개수 2개 증가[최대해방][“스페이스 판타즈문” 이벤트 기간 한정]"
     },
     "スペムンぬいのドロップ獲得数アップ": {
       "jp": "スペムンぬいのドロップ獲得数アップ",
       "cn": "空月玩偶的掉落获得数提升",
       "tw": "Spamoon玩偶的掉落獲得數提升",
-      "na": "Increase amount of SPM Doll per drop",
+      "na": "Increase amount of Spacemoon Plushie per drop",
       "kr": "스페문 인형의 획득 개수 UP"
     },
     "スペムンアクキーのドロップ獲得数を1個増やす【『スペース・ファンタズムーン』イベント期間限定】": {
       "jp": "スペムンアクキーのドロップ獲得数を1個増やす【『スペース・ファンタズムーン』イベント期間限定】",
       "cn": "空月亚钥扣的掉落获得数增加1个【『Space Phantasmoon』活动限定】",
       "tw": "Spamoon壓克力鑰匙圈的掉落獲得數增加1個【『Space Phantasmoon』活動限定】",
-      "na": "Increase SPM Keychain amount per drop by 1 [Event Only]",
+      "na": "Increase Spacemoon Keychain amount per drop by 1 [Event Only]",
       "kr": "스페문 키링의 획득 개수 1개 증가[“스페이스 판타즈문” 이벤트 기간 한정]"
     },
     "スペムンアクキーのドロップ獲得数を2個増やす[最大解放]【『スペース・ファンタズムーン』イベント期間限定】": {
       "jp": "スペムンアクキーのドロップ獲得数を2個増やす[最大解放]【『スペース・ファンタズムーン』イベント期間限定】",
       "cn": "空月亚钥扣的掉落获得数增加2个[最大解放]【『Space Phantasmoon』活动限定】",
       "tw": "Spamoon壓克力鑰匙圈的掉落獲得數增加2個[最大解放]【『Space Phantasmoon』活動限定】",
-      "na": "Increase SPM Keychain amount per drop by 2 [MAX] [Event Only]",
+      "na": "Increase Spacemoon Keychain amount per drop by 2 [MAX] [Event Only]",
       "kr": "스페문 키링의 획득 개수 2개 증가[최대해방][“스페이스 판타즈문” 이벤트 기간 한정]"
     },
     "スペムンアクキーのドロップ獲得数アップ": {
       "jp": "スペムンアクキーのドロップ獲得数アップ",
       "cn": "空月亚钥扣的掉落获得数提升",
       "tw": "Spamoon壓克力鑰匙圈的掉落獲得數提升",
-      "na": "Increase amount of SPM Keychain per drop",
+      "na": "Increase amount of Spacemoon Keychain per drop",
       "kr": "스페문 키링의 획득 개수 UP"
     },
     "スペムンバッヂのドロップ獲得数を1個増やす【『スペース・ファンタズムーン』イベント期間限定】": {
       "jp": "スペムンバッヂのドロップ獲得数を1個増やす【『スペース・ファンタズムーン』イベント期間限定】",
       "cn": "空月徽章的掉落获得数增加1个【『Space Phantasmoon』活动限定】",
       "tw": "Spamoon徽章的掉落獲得數增加1個【『Space Phantasmoon』活動限定】",
-      "na": "Increase SPM Badge amount per drop by 1 [Event Only]",
+      "na": "Increase Spacemoon Badge amount per drop by 1 [Event Only]",
       "kr": "스페문 배지의 획득 개수 1개 증가[“스페이스 판타즈문” 이벤트 기간 한정]"
     },
     "スペムンバッヂのドロップ獲得数を2個増やす[最大解放]【『スペース・ファンタズムーン』イベント期間限定】": {
       "jp": "スペムンバッヂのドロップ獲得数を2個増やす[最大解放]【『スペース・ファンタズムーン』イベント期間限定】",
       "cn": "空月徽章的掉落获得数增加2个[最大解放]【『Space Phantasmoon』活动限定】",
       "tw": "Spamoon徽章的掉落獲得數增加2個[最大解放]【『Space Phantasmoon』活動限定】",
-      "na": "Increase SPM Badge amount per drop by 2 [MAX] [Event Only]",
+      "na": "Increase Spacemoon Badge amount per drop by 2 [MAX] [Event Only]",
       "kr": "스페문 배지의 획득 개수 2개 증가[최대해방][“스페이스 판타즈문” 이벤트 기간 한정]"
     },
     "スペムンバッヂのドロップ獲得数アップ": {
       "jp": "スペムンバッヂのドロップ獲得数アップ",
       "cn": "空月徽章的掉落获得数提升",
       "tw": "Spamoon徽章的掉落獲得數提升",
-      "na": "Increase amount of SPM Badge per drop",
+      "na": "Increase amount of Spacemoon Badge per drop",
       "kr": "스페문 배지의 획득 개수 UP"
     },
     "スペースジオラマチョコ": {
@@ -19016,7 +19016,7 @@
       "jp": "ファンタズムロッド・麗華",
       "cn": "幻想杖·丽华",
       "tw": "幻想杖．麗華",
-      "na": "Phantasm Rod: Grace",
+      "na": "Phantasm Rod Uraraka",
       "kr": "판타즘 로드・여화"
     },
     "ファンタズムーン": {
@@ -27724,7 +27724,7 @@
       "jp": "味方全体のNPを増やす＆宝具威力をアップ(3ターン)＆宝具使用時のチャージ段階を1段階引き上げる状態を付与(1回・3ターン)",
       "cn": "己方全体的宝具值增加＆宝具威力提升(3回合)＆付与使用宝具时充能阶段上升1级的状态(1次·3回合)",
       "tw": "我方全體的NP增加＆寶具威力提升(3回合)＆賦予使用寶具時Charge階段上升1級的狀態(1次．3回合)",
-      "na": "Increase NP Gauge & NP Strength (3 turns) & increase NP Charge by 1 level when using NP (1 time, 3 turns) for all allies",
+      "na": "Increase NP Gauge & NP Strength (3 turns) & NP Charge by 1 level when using NP (1 time, 3 turns) for all allies",
       "kr": "아군 전체의 NP 증가&보구 위력 UP(3턴)&보구 사용 시 차지 단계가 1단계 증가하는 상태 부여(1회・3턴)"
     },
     "味方全体のNPを増やす＆宝具威力をアップ(3ターン)＆精神異常付与成功率をアップ(3ターン)＆〔精神異常〕特攻状態を付与(3ターン)": {
@@ -39281,7 +39281,7 @@
       "jp": "敵単体に超強力な〔悪〕特攻攻撃<オーバーチャージで特攻威力アップ>＆宝具封印状態を付与(1ターン) ＋ 自身のNPをリチャージする<オーバーチャージで効果アップ>＆Extra Attackカード性能をアップ(1ターン) ＋ 自身を除く味方全体の〔今を生きる人類(一部の疑似サーヴァント、デミ・サーヴァントなど)〕のNPを増やす<オーバーチャージで効果アップ>",
       "cn": "对敌方单体发动超强大的〔恶〕特攻攻击<过量充能时特攻威力提升>＆付与宝具封印状态(1回合)＋自身的宝具值回充<过量充能时效果提升>＆额外攻击指令卡性能提升(1回合)＋除自身以外的己方全体的〔活在当下的人类(部分拟似从者、亚从者等)〕宝具值增加<过量充能时效果提升>",
       "tw": "對敵方單體發動超強大的〔惡〕特攻攻擊<Over Charge時特攻威力提升>＆賦予寶具封印狀態(1回合)＋自身的NP增加<Over Charge時效果提升>＆Extra Attack指令卡性能提升(1回合)＋除自身以外的我方全體的〔活在當下的人類(部分擬似從者、亞從者等)〕NP增加<Over Charge時效果提升>",
-      "na": "Deal super effective [Evil] damage <Special Attack effectiveness increases with Overcharge> & inflict NP Seal (1 turn) to a single enemy ＋ Recharge your NP Gauge <effect increases with Overcharge> & increase Extra Attack Card effectiveness (1 turn) for yourself ＋ Increase NP Gauge <effect increases with Overcharge> for all allies with [Modern Humans (some Pseudo-Servants, Demi-Servants, etc.)] excluding yourself",
+      "na": "Deal significant Special Attack damage <Special Attack damage increases with Overcharge> & inflict NP Seal (1 turn) to a single [Evil] enemy + Restore NP Gauge <effect increases with Overcharge> & increase Extra Attack Card effectiveness (1 turn) for yourself + Increase NP Gauge for all [Modern Human (certain Pseudo-Servants, Demi-Servants, etc.)] allies excluding yourself <effect increases with Overcharge>",
       "kr": "적 하나에게 초강력한 [악] 특공 공격<오버차지로 특공 위력 UP>&보구 봉인 상태 부여(1턴) + 자신의 NP 차지<오버차지로 효과 UP>&엑스트라 공격 카드 성능 UP(1턴) + 자신을 제외한 아군 전체의 [지금을 살아가는 인류(일부 의사 서번트, 데미 서번트 등)]의 NP 증가<오버차지로 효과 UP>"
     },
     "敵単体に超強力な〔愛する者〕特攻攻撃<オーバーチャージで特攻威力アップ>＆味方全体のスター発生率をアップ(3ターン)": {
@@ -42942,7 +42942,7 @@
       "jp": "歳末の贈り物",
       "cn": "岁末的礼物",
       "tw": "歲末的禮物",
-      "na": "New Year Present",
+      "na": "End-of-Year Gift",
       "kr": "연말의 선물"
     },
     "死、死、死": {
@@ -47653,7 +47653,7 @@
       "jp": "空想具現化・万物の簒奪",
       "cn": "空想具现化·万物之篡夺",
       "tw": "空想具現化．萬物之篡奪",
-      "na": "Marble Phantasm, Usurpation of All Things",
+      "na": "Marble Phantasm Happy-Verse",
       "kr": "공상구현화・만물의 찬탈"
     },
     "空白の男": {
@@ -48787,7 +48787,7 @@
       "jp": "聖なる夜に祝福を",
       "cn": "于神圣之夜送上祝福",
       "tw": "於神聖之夜送上祝福",
-      "na": "Blessed Be the Holy Night",
+      "na": "Blessings on This Holy Night",
       "kr": "성스러운 밤에 축복을"
     },
     "聖なる泉": {
@@ -51475,7 +51475,7 @@
       "jp": "自身に回避状態(1回)を付与＆Quickカード性能を2%アップ＆クリティカル威力を3%アップ",
       "cn": "付与自身回避状态(1次)＆迅指令卡性能提升2%＆暴击威力提升3%",
       "tw": "賦予自身迴避狀態(1次)＆Quick指令卡性能提升2%＆爆擊威力提升3%",
-      "na": "Grants Evasion for 1 attack.\n Increases Quick performance by 2%.\n Increases critical damage by 3%.",
+      "na": "Apply Evade (1 time) & increase Quick Card effectiveness by 2% & Critical Strength by 3% for yourself",
       "kr": "자신에게 회피 상태(1회) 부여&퀵 카드 성능 2% UP&크리티컬 위력 3% UP"
     },
     "自身に回避状態(1回)を付与＆Quickカード性能を3%アップ": {
@@ -51496,7 +51496,7 @@
       "jp": "自身に回避状態(1回)を付与＆Quickカード性能を3%アップ＆クリティカル威力を5%アップ[最大解放]",
       "cn": "付与自身回避状态(1次)＆迅指令卡性能提升3%＆暴击威力提升5%[最大解放]",
       "tw": "賦予自身迴避狀態(1次)＆Quick指令卡性能提升3%＆爆擊威力提升5%[最大解放]",
-      "na": "Grants Evasion for 1 attack.\n Increases Quick performance by 3%.\n Increases critical damage by 5%.",
+      "na": "Apply Evade (1 time) & increase Quick Card effectiveness by 3% & Critical Strength by 5% for yourself [MAX]",
       "kr": "자신에게 회피 상태(1회) 부여&퀵 카드 성능 3% UP&크리티컬 위력 5% UP[최대해방]"
     },
     "自身に回避状態(1回)を付与＆Quickカード性能を5%アップ[最大解放]": {
@@ -55955,7 +55955,7 @@
       "jp": "自身に無敵貫通状態を付与＆Busterカード性能を3%アップ＆クリティカル威力を15%アップ",
       "cn": "付与自身无敌贯通状态＆力指令卡性能提升3%＆暴击威力提升15%",
       "tw": "賦予自身無敵貫通狀態＆Buster指令卡性能提升3%＆爆擊威力提升15%",
-      "na": "Ignores invincibility.\n Increases Buster performance by 3%.\n Increases critical damage by 15%.",
+      "na": "Apply Ignore Invincible & increase Buster Card effectiveness by 3% & Critical Strength by 15% for yourself",
       "kr": "자신에게 무적 관통 상태 부여&버스터 카드 성능 3% UP&크리티컬 위력 15% UP"
     },
     "自身に無敵貫通状態を付与＆Busterカード性能を5%アップ＆NP獲得量を20%アップ[最大解放]": {
@@ -55969,7 +55969,7 @@
       "jp": "自身に無敵貫通状態を付与＆Busterカード性能を5%アップ＆クリティカル威力を20%アップ[最大解放]",
       "cn": "付与自身无敌贯通状态＆力指令卡性能提升5%＆暴击威力提升20%[最大解放]",
       "tw": "賦予自身無敵貫通狀態＆Buster指令卡性能提升5%＆爆擊威力提升20%[最大解放]",
-      "na": "Ignores invincibility.\n Increases Buster performance by 5%.\n Increases critical damage by 20%.",
+      "na": "Apply Ignore Invincible & increase Buster Card effectiveness by 5% & Critical Strength by 20% for yourself [MAX]",
       "kr": "자신에게 무적 관통 상태 부여&버스터 카드 성능 5% UP&크리티컬 위력 20% UP[최대해방]"
     },
     "自身に無敵貫通状態を付与＆NPを25%チャージした状態でバトルを開始する＆NP獲得量を15%アップ": {
@@ -56984,7 +56984,7 @@
       "jp": "自身のArtsカード性能を10%アップ＆NP獲得量を5%アップ＆宝具威力を5%アップ＆NPを50%チャージした状態でバトルを開始する[最大解放]",
       "cn": "自身的技指令卡性能提升10%＆宝具值获得量提升5%＆宝具威力提升5%＆自身以宝具值已达50%的状态开始战斗[最大解放]",
       "tw": "自身的Arts指令卡性能提升10%＆NP獲得量提升5%＆寶具威力提升5%＆自身以NP已達50%的狀態開始戰鬥[最大解放]",
-      "na": "Increases Arts performance by 10%.\n Increases NP generation rate by 5%.\n Increases NP damage by 5%.\n Starts battle with 50% NP gauge charged.",
+      "na": "Increase Arts Card effectiveness by 10% & NP Gain by 5% & NP Strength by 5% & begin battle with NP charged at 50% for yourself [MAX]",
       "kr": "자신의 아츠 카드 성능 10% UP&NP 획득량 5% UP&보구 위력 5% UP&NP를 50% 차지한 상태로 배틀을 개시[최대해방]"
     },
     "自身のArtsカード性能を10%アップ＆〔悪〕特攻状態を20%付与[最大解放]": {
@@ -57985,7 +57985,7 @@
       "jp": "自身のArtsカード性能を8%アップ＆NP獲得量を3%アップ＆宝具威力を3%アップ＆NPを30%チャージした状態でバトルを開始する",
       "cn": "自身的技指令卡性能提升8%＆宝具值获得量提升3%＆宝具威力提升3%＆自身以宝具值已达30%的状态开始战斗",
       "tw": "自身的Arts指令卡性能提升8%＆NP獲得量提升3%＆寶具威力提升3%＆自身以NP已達30%的狀態開始戰鬥",
-      "na": "Increases Arts performance by 8%.\n Increases NP generation rate by 3%.\n Increases NP damage by 3%.\n Starts battle with 30% NP gauge charged.",
+      "na": "Increase Arts Card effectiveness by 8% & NP Gain by 3% & NP Strength by 3% & begin battle with NP charged at 30% for yourself",
       "kr": "자신의 아츠 카드 성능 8% UP&NP 획득량 3% UP&보구 위력 3% UP&NP를 30% 차지한 상태로 배틀을 개시"
     },
     "自身のArtsカード性能を8%アップ＆NP獲得量を5%アップ[最大解放]": {
@@ -58405,7 +58405,7 @@
       "jp": "自身のArtsカード性能をアップ(3ターン)＆Busterカード性能をアップ(3ターン)＆Extra攻撃が全体攻撃化する状態<1体あたりのダメージは単体攻撃時から半減>を付与(3ターン)＆Extra Attackカード性能をアップ(3ターン)＆NPを増やす",
       "cn": "自身的技指令卡性能提升(3回合)＆力指令卡性能提升(3回合)＆付与额外攻击全体化的状态<对每个敌人的伤害与单体攻击相比减半>(3回合)＆额外攻击指令卡性能提升(3回合)＆宝具值增加",
       "tw": "自身的Arts指令卡性能提升(3回合)＆Buster指令卡性能提升(3回合)＆賦予Extra Attack全體化的狀態<對每個敵人的傷害與單體攻擊相比減半>(3回合)＆Extra Attack指令卡性能提升(3回合)＆NP增加",
-      "na": "Increase your Arts Card effectiveness (3 turns) & increase Buster Card effectiveness (3 turns) & Apply a state where Extra Attack becomes an all-target attack <damage dealt to each enemy is halved compared to a single-target attack> (3 turns) & increase Extra Attack Card effectiveness (3 turns) & increase NP Gauge",
+      "na": "Increase Arts Card effectiveness (3 turns) & Buster Card effectiveness (3 turns) & Extra attacks will target all enemies <damage against each target is halved compared to single target attack> (3 turns) & increase Extra Attack Card effectiveness (3 turns) & NP Gauge for yourself",
       "kr": "자신의 아츠 카드 성능 UP(3턴)&버스터 카드 성능 UP(3턴)&엑스트라 공격이 적 전체를 공격하는 상태<적 하나당 대미지는 단일 공격 시의 절반으로 감소> 부여(3턴)&엑스트라 공격 카드 성능 UP(3턴)&NP 증가"
     },
     "自身のArtsカード性能をアップ(3ターン)＆Busterカード性能をアップ(3ターン)＆NPを増やす": {
@@ -60414,7 +60414,7 @@
       "jp": "自身のHP回復量を15%アップ＆NP獲得量を5%アップ＆毎ターンNP2%獲得状態を付与",
       "cn": "自身的生命值回复量提升15%＆宝具值获得量提升5%＆付与每回合获得宝具值2%的状态",
       "tw": "自身的HP恢復量提升15%＆NP獲得量提升5%＆賦予每回合獲得NP2%的狀態",
-      "na": "Increases healing received by 15%.\n Increases NP generation rate by 5%.\n Charges NP gauge by 2% every turn.",
+      "na": "Increase HP Recovery amount by 15% & NP Gain by 5% & NP Gauge by 2% each turn for yourself",
       "kr": "자신의 HP 회복량 15% UP&NP 획득량 5% UP&매 턴 NP 2% 획득 상태 부여"
     },
     "自身のHP回復量を15%アップ＆ダメージを300カットする状態を付与": {
@@ -60442,7 +60442,7 @@
       "jp": "自身のHP回復量を20%アップ＆NP獲得量を10%アップ＆毎ターンNP3%獲得状態を付与[最大解放]",
       "cn": "自身的生命值回复量提升20%＆宝具值获得量提升10%＆付与每回合获得宝具值3%的状态[最大解放]",
       "tw": "自身的HP恢復量提升20%＆NP獲得量提升10%＆賦予每回合獲得NP3%的狀態[最大解放]",
-      "na": "Increases healing received by 20%.\n Increases NP generation rate by 10%.\n Charges NP gauge by 3% every turn.",
+      "na": "Increase HP Recovery amount by 20% & NP Gain by 10% & NP Gauge by 3% each turn for yourself [MAX]",
       "kr": "자신의 HP 회복량 20% UP&NP 획득량 10% UP&매 턴 NP 3% 획득 상태 부여[최대해방]"
     },
     "自身のHP回復量を20%アップ＆NP獲得量を20%アップ[最大解放]": {
@@ -75905,7 +75905,7 @@
       "jp": "謎のネコG",
       "cn": "谜之猫G",
       "tw": "謎之貓G",
-      "na": "Mysterious Cat G",
+      "na": "Mysterious Neco G",
       "kr": "수수께끼의 네코 G"
     },
     "謎のヒロインX": {
