@@ -117879,5 +117879,243 @@
       }
     ],
     "alternate_forms_id": []
+  },
+  {
+    "id": 506200,
+    "collection_no": 490,
+    "name": "蒼崎橙子",
+    "class_name": "caster",
+    "rarity": 5,
+    "flag": "normal",
+    "assets": {
+      "chara_graph": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/JP/CharaGraph/506200/506200a@1.png",
+          "2": "https://static.atlasacademy.io/JP/CharaGraph/506200/506200a@2.png",
+          "3": "https://static.atlasacademy.io/JP/CharaGraph/506200/506200b@1.png",
+          "4": "https://static.atlasacademy.io/JP/CharaGraph/506200/506200b@2.png"
+        },
+        "costume": {},
+        "transform_group": {}
+      },
+      "faces": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/JP/Faces/f_5062000.png",
+          "2": "https://static.atlasacademy.io/JP/Faces/f_5062001.png",
+          "3": "https://static.atlasacademy.io/JP/Faces/f_5062002.png",
+          "4": "https://static.atlasacademy.io/JP/Faces/f_5062003.png"
+        },
+        "costume": {},
+        "transform_group": {}
+      },
+      "commands": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/JP/Servants/Commands/506200/card_servant_1.png",
+          "2": "https://static.atlasacademy.io/JP/Servants/Commands/506200/card_servant_2.png",
+          "3": "https://static.atlasacademy.io/JP/Servants/Commands/506200/card_servant_3.png"
+        },
+        "costume": {},
+        "transform_group": {}
+      },
+      "status": {
+        "ascension": {
+          "1": "https://static.atlasacademy.io/JP/Servants/Status/506200/status_servant_1.png",
+          "2": "https://static.atlasacademy.io/JP/Servants/Status/506200/status_servant_2.png",
+          "3": "https://static.atlasacademy.io/JP/Servants/Status/506200/status_servant_3.png"
+        },
+        "costume": {},
+        "transform_group": {}
+      }
+    },
+    "gender": "female",
+    "nps": [
+      {
+        "id": 506201,
+        "num": 1,
+        "name": "伽藍の堂",
+        "detail": "自身が〔暗黒詐称〕状態の時、敵全体の強化状態を解除＆敵全体のチャージを減らし、減らせた量に応じたNPを獲得する ＋ 敵全体に強力な〔天の力を持つ敵〕特攻攻撃<オーバーチャージで特攻威力アップ>＆防御力をダウン(3ターン) ＋ スターを獲得",
+        "card_type": "arts",
+        "targets": [],
+        "locked": [],
+        "ascensions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "costumes": []
+      },
+      {
+        "id": 506298,
+        "num": 98,
+        "name": "伽藍の堂",
+        "detail": "自身が〔暗黒詐称〕状態の時、敵全体の強化状態を解除＆敵全体のチャージを減らし、減らせた量に応じたNPを獲得する ＋ 敵全体に強力な〔天の力を持つ敵〕特攻攻撃<オーバーチャージで特攻威力アップ>＆防御力をダウン(3ターン) ＋ スターを獲得",
+        "card_type": "quick",
+        "targets": [],
+        "locked": [],
+        "ascensions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "costumes": []
+      },
+      {
+        "id": 506299,
+        "num": 99,
+        "name": "伽藍の堂",
+        "detail": "自身が〔暗黒詐称〕状態の時、敵全体の強化状態を解除＆敵全体のチャージを減らし、減らせた量に応じたNPを獲得する ＋ 敵全体に強力な〔天の力を持つ敵〕特攻攻撃<オーバーチャージで特攻威力アップ>＆防御力をダウン(3ターン) ＋ スターを獲得",
+        "card_type": "buster",
+        "targets": [],
+        "locked": [],
+        "ascensions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "costumes": []
+      }
+    ],
+    "skills": [
+      {
+        "id": 2746650,
+        "num": 1,
+        "name": "人形師 EX",
+        "detail": "自身の宝具カードのタイプを選択した味方の宝具カードのタイプに変化させる(3ターン)＆選択した味方の宝具効果タイプによって異なる効果を得る<攻撃宝具の場合、攻撃力をアップ(3ターン)・補助宝具の場合、宝具使用時のチャージ段階を2段階引き上げる状態を付与(1回・3ターン)>＆NPを増やす",
+        "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00829.png",
+        "cooldown": 8,
+        "functions": [
+          {
+            "target": "TargetAll",
+            "act_select_index": null,
+            "choice2": null,
+            "choice3": null,
+            "np2": null,
+            "np3": null,
+            "transform": null
+          }
+        ],
+        "locked": [],
+        "ascensions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "costumes": []
+      },
+      {
+        "id": 2747550,
+        "num": 2,
+        "name": "攻性擬躰 A",
+        "detail": "味方単体の攻撃力をアップ(3ターン)＆Quickカード性能をアップ(3ターン)＆Artsカード性能をアップ(3ターン)＆Busterカード性能をアップ(3ターン)＆クリティカル威力をアップ(3ターン)＆NPを増やす＆HPを3000減らす【デメリット】＆「敵ターン終了後に自身のHPを回復する状態」を付与(1ターン)",
+        "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00300.png",
+        "cooldown": 9,
+        "functions": [
+          {
+            "target": "TargetOne",
+            "act_select_index": null,
+            "choice2": null,
+            "choice3": null,
+            "np2": null,
+            "np3": null,
+            "transform": null
+          }
+        ],
+        "locked": [],
+        "ascensions": [
+          2,
+          3,
+          4
+        ],
+        "costumes": []
+      },
+      {
+        "id": 2748650,
+        "num": 3,
+        "name": "底の開いた宇宙 EX",
+        "detail": "自身のNPを20%消費する【デメリット】＆NPを20%消費できた時、自身の宝具威力をアップ(3ターン) ＋ 自身のNPが0%の時、自身に〔暗黒詐称〕状態<NPが0%の時に宝具を使用可能にする状態>を付与(1ターン)＆NPを獲得できない状態を付与(1ターン)<強化扱い・宝具使用で解除> ＋ 自身のNPが0%でない時、自身を除く味方全体のNPを増やす＆自身のNPを0%にする【デメリット】 ＋ 自身の強化解除耐性をアップ(3ターン)",
+        "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00830.png",
+        "cooldown": 8,
+        "functions": [
+          {
+            "target": "TargetAll",
+            "act_select_index": null,
+            "choice2": null,
+            "choice3": null,
+            "np2": null,
+            "np3": null,
+            "transform": null
+          }
+        ],
+        "locked": [],
+        "ascensions": [
+          3,
+          4
+        ],
+        "costumes": []
+      }
+    ],
+    "append_passives": [
+      {
+        "num": 100,
+        "skill": {
+          "id": 3001000,
+          "num": 0,
+          "name": "追撃技巧向上",
+          "original_name": "追撃技巧向上",
+          "detail": "自身のExtra Attackカードの性能を{{1:Value:m}}%アップする",
+          "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00301.png"
+        }
+      },
+      {
+        "num": 101,
+        "skill": {
+          "id": 3002000,
+          "num": 0,
+          "name": "魔力装填",
+          "original_name": "魔力装填",
+          "detail": "自身のNPを{{1:Value:y}}%チャージした状態でバトルを開始する",
+          "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00601.png"
+        }
+      },
+      {
+        "num": 102,
+        "skill": {
+          "id": 3013000,
+          "num": 0,
+          "name": "対アルターエゴ攻撃適性",
+          "original_name": "対アルターエゴ攻撃適性",
+          "detail": "自身の〔アルターエゴ〕クラスに対する攻撃力を{{1:Value:m}}%アップする",
+          "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00300.png"
+        }
+      },
+      {
+        "num": 103,
+        "skill": {
+          "id": 3033000,
+          "num": 0,
+          "name": "特撃技巧向上",
+          "original_name": "特撃技巧向上",
+          "detail": "自身のクリティカル威力を{{1:Value:m}}%アップする",
+          "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00303.png"
+        }
+      },
+      {
+        "num": 104,
+        "skill": {
+          "id": 3034000,
+          "num": 0,
+          "name": "スキル再装填",
+          "original_name": "スキル再装填",
+          "detail": "自身に「スキル使用後に使用したスキルのチャージを1進める状態」を付与(1回<Lv.6～9だと2回、Lv.10だと3回、スキルごとに1回限り>)",
+          "icon": "https://static.atlasacademy.io/JP/SkillIcons/skill_00613.png"
+        }
+      }
+    ],
+    "costumes": [],
+    "alternate_forms_id": []
   }
 ]

@@ -97600,5 +97600,209 @@
         "detail": "[servantName 506100](キャスター)装備時のみ、自身に毎ターンスター8個獲得状態を付与 ＋ 自身がフィールドにいる間、味方全体に〔秩序〕特攻状態を8%付与＆〔善〕特攻状態を8%付与"
       }
     ]
+  },
+  {
+    "id": 9409840,
+    "collection_no": 2731,
+    "name": "厄除けの一矢",
+    "original_name": "厄除けの一矢",
+    "type": "servantEquip",
+    "flag": "svtEquipEvent",
+    "rarity": 5,
+    "cost": 12,
+    "assets": {
+      "chara_graph": {
+        "9409840": "https://static.atlasacademy.io/JP/CharaGraph/9409840/9409840a.png"
+      },
+      "faces": {
+        "9409840": "https://static.atlasacademy.io/JP/Faces/f_94098400.png"
+      },
+      "equip_face": {
+        "9409840": "https://static.atlasacademy.io/JP/EquipFaces/f_94098400.png"
+      }
+    },
+    "atk_max": 1000,
+    "hp_max": 1600,
+    "skills": [
+      {
+        "id": 995541,
+        "name": "厄除けの一矢",
+        "original_name": "厄除けの一矢",
+        "detail": "自身のNPを50%チャージした状態でバトルを開始する＆宝具使用時にチャージ段階を1段階分上げる(1回)＆弱体耐性を5%アップ"
+      },
+      {
+        "id": 995542,
+        "name": "厄除けの一矢",
+        "original_name": "厄除けの一矢",
+        "detail": "自身のNPを60%チャージした状態でバトルを開始する＆宝具使用時にチャージ段階を1段階分上げる(1回)＆弱体耐性を10%アップ[最大解放]"
+      }
+    ]
+  },
+  {
+    "id": 9409850,
+    "collection_no": 2732,
+    "name": "明くる年の此方から",
+    "original_name": "明くる年の此方から",
+    "type": "servantEquip",
+    "flag": "svtEquipEvent",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9409850": "https://static.atlasacademy.io/JP/CharaGraph/9409850/9409850a.png"
+      },
+      "faces": {
+        "9409850": "https://static.atlasacademy.io/JP/Faces/f_94098500.png"
+      },
+      "equip_face": {
+        "9409850": "https://static.atlasacademy.io/JP/EquipFaces/f_94098500.png"
+      }
+    },
+    "atk_max": 1500,
+    "hp_max": 0,
+    "skills": [
+      {
+        "id": 995543,
+        "name": "明くる年の此方から",
+        "original_name": "明くる年の此方から",
+        "detail": "自身に毎ターンNP4%獲得状態を付与＆クリティカル威力を5%アップ＆スター集中度を50%アップ"
+      },
+      {
+        "id": 995544,
+        "name": "明くる年の此方から",
+        "original_name": "明くる年の此方から",
+        "detail": "自身に毎ターンNP5%獲得状態を付与＆クリティカル威力を10%アップ＆スター集中度を100%アップ[最大解放]"
+      }
+    ]
+  },
+  {
+    "id": 9409860,
+    "collection_no": 2733,
+    "name": "子羊たちの沈黙",
+    "original_name": "子羊たちの沈黙",
+    "type": "servantEquip",
+    "flag": "svtEquipEvent",
+    "rarity": 3,
+    "cost": 5,
+    "assets": {
+      "chara_graph": {
+        "9409860": "https://static.atlasacademy.io/JP/CharaGraph/9409860/9409860a.png"
+      },
+      "faces": {
+        "9409860": "https://static.atlasacademy.io/JP/Faces/f_94098600.png"
+      },
+      "equip_face": {
+        "9409860": "https://static.atlasacademy.io/JP/EquipFaces/f_94098600.png"
+      }
+    },
+    "atk_max": 0,
+    "hp_max": 1500,
+    "skills": [
+      {
+        "id": 995545,
+        "name": "子羊たちの沈黙",
+        "original_name": "子羊たちの沈黙",
+        "detail": "クエストクリアで得られるQPを2027増やす"
+      },
+      {
+        "id": 995546,
+        "name": "子羊たちの沈黙",
+        "original_name": "子羊たちの沈黙",
+        "detail": "クエストクリアで得られるQPを2027増やす ＋ 自身の強化解除耐性を2.7%アップ[最大解放]"
+      }
+    ]
+  },
+  {
+    "id": 9312750,
+    "collection_no": 2734,
+    "name": "スノー・クラフト",
+    "original_name": "スノー・クラフト",
+    "type": "servantEquip",
+    "flag": "svtEquipCampaign",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9312750": "https://static.atlasacademy.io/JP/CharaGraph/9312750/9312750a.png"
+      },
+      "faces": {
+        "9312750": "https://static.atlasacademy.io/JP/Faces/f_93127500.png"
+      },
+      "equip_face": {
+        "9312750": "https://static.atlasacademy.io/JP/EquipFaces/f_93127500.png"
+      }
+    },
+    "atk_max": 0,
+    "hp_max": 2027,
+    "skills": [
+      {
+        "id": 995535,
+        "name": "スノー・クラフト",
+        "original_name": "スノー・クラフト",
+        "detail": "自身の被ダメージを300カットする状態を付与"
+      }
+    ]
+  },
+  {
+    "id": 9810230,
+    "collection_no": 2735,
+    "name": "概念礼装EXPカード：羊を数える",
+    "original_name": "概念礼装EXPカード：羊を数える",
+    "type": "servantEquip",
+    "flag": "svtEquipExp",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9810230": "https://static.atlasacademy.io/JP/CharaGraph/9810230/9810230a.png"
+      },
+      "faces": {
+        "9810230": "https://static.atlasacademy.io/JP/Faces/f_98102300.png"
+      },
+      "equip_face": {
+        "9810230": "https://static.atlasacademy.io/JP/EquipFaces/f_98102300.png"
+      }
+    },
+    "atk_max": 0,
+    "hp_max": 0,
+    "skills": [
+      {
+        "id": 995537,
+        "name": "概念礼装EXPカード：羊を数える",
+        "original_name": "概念礼装EXPカード：羊を数える",
+        "detail": "効果なし"
+      }
+    ]
+  },
+  {
+    "id": 9312780,
+    "collection_no": 2736,
+    "name": "クライン・ゲート",
+    "original_name": "クライン・ゲート",
+    "type": "servantEquip",
+    "flag": "svtEquipFriendShip",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9312780": "https://static.atlasacademy.io/JP/CharaGraph/9312780/9312780a.png"
+      },
+      "faces": {
+        "9312780": "https://static.atlasacademy.io/JP/Faces/f_93127800.png"
+      },
+      "equip_face": {
+        "9312780": "https://static.atlasacademy.io/JP/EquipFaces/f_93127800.png"
+      }
+    },
+    "atk_max": 100,
+    "hp_max": 100,
+    "skills": [
+      {
+        "id": 995539,
+        "name": "クライン・ゲート",
+        "original_name": "クライン・ゲート",
+        "detail": "[servantName 506200](キャスター)装備時のみ、自身の宝具威力を30%アップ＆「NPが0%の時、攻撃時のダメージ前に自身の攻撃力を20%アップ(1回)する状態」を付与"
+      }
+    ]
   }
 ]
