@@ -2494,7 +2494,7 @@
     },
     "[servantName 506200](キャスター)装備時のみ、自身の宝具威力を30%アップ＆「NPが0%の時、攻撃時のダメージ前に自身の攻撃力を20%アップ(1回)する状態」を付与": {
       "jp": "[servantName 506200](キャスター)装備時のみ、自身の宝具威力を30%アップ＆「NPが0%の時、攻撃時のダメージ前に自身の攻撃力を20%アップ(1回)する状態」を付与",
-      "cn": "[servantName 506200]（Caster）装备时，自身的宝具威力提升30%＆赋予「NP为0%时，攻击时在造成伤害前自身攻击力提升20%（1次）的状态」",
+      "cn": "苍崎橙子(Caster)装备时，自身的宝具威力提升30%＆付与「NP为0%时，攻击造成伤害前，自身的攻击力提升20%(1次)」的状态",
       "tw": "[servantName 506200]（Caster）裝備時，自身的寶具威力提升30%＆賦予「NP為0%時，攻擊時在造成傷害前自身攻擊力提升20%（1次）的狀態」",
       "na": "When equipped by [servantName 506200] (Caster) only, increase own Noble Phantasm damage by 30% and grant the state \"When NP is 0%, increase own ATK by 20% (1 time) before damage when attacking.\"",
       "kr": "[servantName 506200](캐스터) 장착 시에만 자신의 보구 위력 30% 증가＆「NP가 0%일 때 공격 시 대미지 발생 전에 자신의 공격력 20% 증가(1회) 상태」 부여"
@@ -11463,14 +11463,14 @@
       "jp": "クエストクリアで得られるQPを2025増やす",
       "cn": "关卡通关时获得的量子增加2026",
       "tw": "任務通關時獲得的QP增加2026",
-      "na": "Increase the amount of QP earned by 2025 when completing quests",
+      "na": "Increase the amount of QP earned by 2027 when completing quests",
       "kr": "퀘스트 클리어로 얻는 QP를 2026 증가"
     },
     "クエストクリアで得られるQPを2025増やす ＋ 自身のスター集中度を2.5%アップ[最大解放]": {
       "jp": "クエストクリアで得られるQPを2025増やす ＋ 自身のスター集中度を2.5%アップ[最大解放]",
       "cn": "关卡通关时获得的量子增加2026＋自身的暴击星集中度提升2.5%[最大解放]",
       "tw": "任務通關時獲得的QP增加2026＋自身的爆擊星集中提升2.5%[最大解放]",
-      "na": "Increase the amount of QP earned by 2025 when completing quests + Increase your C. Star Gather Rate by 2.5% for yourself [MAX]",
+      "na": "Increase the amount of QP earned by 2027 when completing quests + Increase C. Star Gather Rate by 2.7% for yourself [MAX]",
       "kr": "퀘스트 클리어로 얻는 QP를 2026 증가 + 자신의 스타 집중도를 2.6% UP[최대해방]"
     },
     "クエストクリアで得られるQPを2026増やす": {
@@ -11489,14 +11489,14 @@
     },
     "クエストクリアで得られるQPを2027増やす": {
       "jp": "クエストクリアで得られるQPを2027増やす",
-      "cn": "通关任务时获得的QP增加2027",
+      "cn": "关卡通关时获得的QP增加2027",
       "tw": "通關任務時獲得的QP增加2027",
       "na": "Increase QP earned upon quest completion by 2,027.",
       "kr": "퀘스트 클리어 시 획득하는 QP 2027 증가"
     },
     "クエストクリアで得られるQPを2027増やす ＋ 自身の強化解除耐性を2.7%アップ[最大解放]": {
       "jp": "クエストクリアで得られるQPを2027増やす ＋ 自身の強化解除耐性を2.7%アップ[最大解放]",
-      "cn": "通关任务时获得的QP增加2027 ＋ 自身的强化解除耐性提升2.7%[最大解放]",
+      "cn": "关卡通关时获得的QP增加2027 ＋ 自身的强化解除耐性提升2.7%[最大解放]",
       "tw": "通關任務時獲得的QP增加2027 ＋ 自身的強化解除耐性提升2.7%[最大解放]",
       "na": "Increase QP earned upon quest completion by 2,027. Increase own buff removal resistance by 2.7% [Max Limit Break].",
       "kr": "퀘스트 클리어 시 획득하는 QP 2027 증가 ＋ 자신의 강화 해제 내성 2.7% 증가[최대해방]"
@@ -11937,7 +11937,7 @@
     },
     "クライン・ゲート": {
       "jp": "クライン・ゲート",
-      "cn": "Klein Gate",
+      "cn": "克莱因之门",
       "tw": "Klein Gate",
       "na": "Klein Gate",
       "kr": "Klein Gate"
@@ -13143,7 +13143,7 @@
       "jp": "サッカやろうぜ！",
       "cn": "踢足球吧！",
       "tw": "踢足球吧！",
-      "na": "Let's Play Soccer!",
+      "na": "Let's Play Xokta!",
       "kr": "축구하자!"
     },
     "サテライトステーション23-24": {
@@ -15234,7 +15234,7 @@
     },
     "スノー・クラフト": {
       "jp": "スノー・クラフト",
-      "cn": "Snow Craft",
+      "cn": "雪人",
       "tw": "Snow Craft",
       "na": "Snow Craft",
       "kr": "Snow Craft"
@@ -24327,7 +24327,7 @@
     },
     "人形師 EX": {
       "jp": "人形師 EX",
-      "cn": "Puppeteer EX",
+      "cn": "人偶师 EX",
       "tw": "Puppeteer EX",
       "na": "Puppeteer EX",
       "kr": "Puppeteer EX"
@@ -26448,7 +26448,7 @@
     },
     "厄除けの一矢": {
       "jp": "厄除けの一矢",
-      "cn": "驱邪之矢",
+      "cn": "一箭消灾",
       "tw": "除厄之矢",
       "na": "An Arrow to Ward Off Evil",
       "kr": "액막이의 화살"
@@ -29292,7 +29292,7 @@
       "jp": "味方単体に回避状態を付与(1回・3ターン) ＋ スターを獲得",
       "cn": "付与己方单体回避状态(1次·3回合)＋获得暴击星",
       "tw": "賦予我方單體迴避狀態(1次．3回合)＋獲得爆擊星",
-      "na": "Apply Evade (1 time, 3 turns) to a single ally + Gain C. Stars",
+      "na": "Apply Evade (1 time, 3 turns) for a single ally + Gain C. Stars ",
       "kr": "아군 한 명에게 회피 상태 부여(1회・3턴) + 스타 획득"
     },
     "味方単体に回避状態を付与(1回・3ターン)＆HPを回復": {
@@ -33049,7 +33049,7 @@
     },
     "子羊たちの沈黙": {
       "jp": "子羊たちの沈黙",
-      "cn": "羔羊们的沉默",
+      "cn": "沉默的羔羊们",
       "tw": "羔羊們的沉默",
       "na": "The Silence of the Lambs",
       "kr": "어린 양들의 침묵"
@@ -34673,7 +34673,7 @@
     },
     "底の開いた宇宙 EX": {
       "jp": "底の開いた宇宙 EX",
-      "cn": "底部敞开的宇宙 EX",
+      "cn": "空底宇宙 EX",
       "tw": "底部敞開的宇宙 EX",
       "na": "Open-Ended Universe EX",
       "kr": "밑바닥이 열린 우주 EX"
@@ -36738,7 +36738,7 @@
     },
     "攻性擬躰 A": {
       "jp": "攻性擬躰 A",
-      "cn": "攻击性拟态 A",
+      "cn": "攻性拟体 A",
       "tw": "攻擊性擬態 A",
       "na": "Offensive Mimetic Organism A",
       "kr": "공격성 의태 A"
@@ -40805,7 +40805,7 @@
     },
     "明くる年の此方から": {
       "jp": "明くる年の此方から",
-      "cn": "来自新年的此方",
+      "cn": "自新年的此方",
       "tw": "來自新年的此方",
       "na": "From the Other Side of the Coming Year",
       "kr": "다가오는 새해의 이쪽에서"
@@ -40814,7 +40814,7 @@
       "jp": "明けの光暈",
       "cn": "新年的光晕",
       "tw": "新年的光暈",
-      "na": "The Glow of Dawn",
+      "na": "Halo of Dawn",
       "kr": "새해의 햇무리"
     },
     "明日の先": {
@@ -41129,7 +41129,7 @@
       "jp": "春待つ君と",
       "cn": "伴君待春",
       "tw": "伴君待春",
-      "na": "Waiting for Spring With You",
+      "na": "Waiting for Spring with You",
       "kr": "봄을 기다리는 너와"
     },
     "春遠からじ": {
@@ -53708,7 +53708,7 @@
       "jp": "自身に毎ターンNP4%獲得状態を付与＆Artsカード性能を6%アップ＆宝具使用時にチャージ段階を2段階分上げる(1回)",
       "cn": "付与自身每回合获得宝具值4%的状态＆技指令卡性能提升6%＆使用宝具时充能阶段上升2级(1次)",
       "tw": "賦予自身每回合獲得NP4%的狀態＆Arts指令卡性能提升6%＆使用寶具時Charge階段上升2級(1次)",
-      "na": "Charges NP gauge by 4% every turn.\n Increases Arts performance by 6%.\n Overcharges NP by 2 stages for 1 time.",
+      "na": "Increase NP Gauge by 4% each turn & Arts Card effectiveness by 6% & NP Charge by 2 levels when using NP (1 time) for yourself",
       "kr": "자신에게 매 턴 NP 4% 획득 상태 부여&아츠 카드 성능 6% UP&보구 사용 시 차지 단계를 2단계 증가(1회)"
     },
     "自身に毎ターンNP4%獲得状態を付与＆Artsカード性能を8%アップ＆クリティカル威力を15%アップ": {
@@ -53874,7 +53874,7 @@
     },
     "自身に毎ターンNP4%獲得状態を付与＆クリティカル威力を5%アップ＆スター集中度を50%アップ": {
       "jp": "自身に毎ターンNP4%獲得状態を付与＆クリティカル威力を5%アップ＆スター集中度を50%アップ",
-      "cn": "付与自身每回合获得NP4%的状态＆暴击威力提升5%＆暴击星集中度提升50%",
+      "cn": "付与自身毎回合获得4%NP的状态＆暴击威力提升5%＆暴击星集中度提升50%",
       "tw": "付與自身每回合獲得NP4%的狀態＆暴擊威力提升5%＆暴擊星集中度提升50%",
       "na": "Gain 4% NP each turn & increase Critical Strength by 5% & increase Critical Star Gather Rate by 50%",
       "kr": "자신에게 매 턴 NP 4% 획득 상태 부여＆크리티컬 위력 5% 증가＆스타 집중도 50% 증가"
@@ -54023,7 +54023,7 @@
       "jp": "自身に毎ターンNP5%獲得状態を付与＆Artsカード性能を8%アップ＆宝具使用時にチャージ段階を2段階分上げる(1回)[最大解放]",
       "cn": "付与自身每回合获得宝具值5%的状态＆技指令卡性能提升8%＆使用宝具时充能阶段上升2级(1次)[最大解放]",
       "tw": "賦予自身每回合獲得NP5%的狀態＆Arts指令卡性能提升8%＆使用寶具時Charge階段上升2級(1次)[最大解放]",
-      "na": "Charges NP gauge by 5% every turn.\n Increases Arts performance by 8%.\n Overcharges NP by 2 stages for 1 time.",
+      "na": "Increase NP Gauge by 5% each turn & Arts Card effectiveness by 8% & NP Charge by 2 levels when using NP (1 time) for yourself [MAX]",
       "kr": "자신에게 매 턴 NP 5% 획득 상태 부여&아츠 카드 성능 8% UP&보구 사용 시 차지 단계를 2단계 증가(1회)[최대해방]"
     },
     "自身に毎ターンNP5%獲得状態を付与＆Busterカードの性能を12%アップ[最大解放]": {
@@ -54105,7 +54105,7 @@
     },
     "自身に毎ターンNP5%獲得状態を付与＆クリティカル威力を10%アップ＆スター集中度を100%アップ[最大解放]": {
       "jp": "自身に毎ターンNP5%獲得状態を付与＆クリティカル威力を10%アップ＆スター集中度を100%アップ[最大解放]",
-      "cn": "付与自身每回合获得NP5%的状态＆暴击威力提升10%＆暴击星集中度提升100%[最大解放]",
+      "cn": "付与自身毎回合获得5%NP的状态＆暴击威力提升10%＆暴击星集中度提升100%[最大解放]",
       "tw": "付與自身每回合獲得NP5%的狀態＆暴擊威力提升10%＆暴擊星集中度提升100%[最大解放]",
       "na": "Gain 5% NP each turn & increase Critical Strength by 10% & increase Critical Star Gather Rate by 100% [Max Limit Break]",
       "kr": "자신에게 매 턴 NP 5% 획득 상태 부여＆크리티컬 위력 10% 증가＆스타 집중도 100% 증가[최대 해방]"
@@ -64271,7 +64271,7 @@
       "jp": "自身のQuickカード性能をアップ(3ターン)<オーバーチャージで効果アップ> ＋ 敵単体に超強力な攻撃＆高確率で魅了状態を付与(1ターン)",
       "cn": "自身的迅指令卡性能提升(3回合)<过量充能时效果提升>＋对敌方单体发动超强大的攻击＆高概率付与魅惑(1回合)",
       "tw": "自身的Quick指令卡性能提升(3回合)<Over Charge時效果提升>＋對敵方單體發動超強大的攻擊＆高機率賦予魅惑(1回合)",
-      "na": "Increase your Quick Card effectiveness (3 turns) <effect increases with Overcharge> + Deal significant damage & high chance to inflict Charm (1 turn) to a single enemy",
+      "na": "Increase Quick Card effectiveness (3 turns) <effect increases with Overcharge> for yourself + Deal significant damage & high chance to inflict Charm (1 turn) to a single enemy",
       "kr": "자신의 퀵 카드 성능 UP(3턴)<오버차지로 효과 UP> + 적 하나에게 초강력한 공격&높은 확률로 매료 상태 부여(1턴)"
     },
     "自身のQuickカード性能をアップ(3ターン)<オーバーチャージで効果アップ> ＋ 敵単体に高確率で魅了状態を付与(1ターン)▲＆超強力な〔魅了〕状態特攻攻撃▲": {
@@ -66105,7 +66105,7 @@
       "jp": "自身のスター集中度を300%アップ＆Artsカード性能を3%アップ＆NP獲得量を5%アップ",
       "cn": "自身的暴击星集中度提升300%＆技指令卡性能提升3%＆宝具值获得量提升5%",
       "tw": "自身的爆擊星集中提升300%＆Arts指令卡性能提升3%＆NP獲得量提升5%",
-      "na": "Increases critical star absorption by 300%.\n Increases Arts performance by 3%.\n Increases NP generation rate by 5%.",
+      "na": "Increase C. Star Gather Rate by 300% & Arts Card effectiveness by 3% & NP Gain by 5% for yourself",
       "kr": "자신의 스타 집중도 300% UP&아츠 카드 성능 3% UP&NP 획득량 5% UP"
     },
     "自身のスター集中度を300%アップ＆Artsカード性能を3%アップ＆宝具威力を5%アップ": {
@@ -66203,7 +66203,7 @@
       "jp": "自身のスター集中度を400%アップ＆Artsカード性能を5%アップ＆NP獲得量を10%アップ[最大解放]",
       "cn": "自身的暴击星集中度提升400%＆技指令卡性能提升5%＆宝具值获得量提升10%[最大解放]",
       "tw": "自身的爆擊星集中提升400%＆Arts指令卡性能提升5%＆NP獲得量提升10%[最大解放]",
-      "na": "Increases critical star absorption by 400%.\n Increases Arts performance by 5%.\n Increases NP generation rate by 10%.",
+      "na": "Increase C. Star Gather Rate by 400% & Arts Card effectiveness by 5% & NP Gain by 10% for yourself [MAX]",
       "kr": "자신의 스타 집중도 400% UP&아츠 카드 성능 5% UP&NP 획득량 10% UP[최대해방]"
     },
     "自身のスター集中度を400%アップ＆Artsカード性能を5%アップ＆宝具威力を10%アップ[最大解放]": {
@@ -69400,7 +69400,7 @@
     },
     "自身の被ダメージを300カットする状態を付与": {
       "jp": "自身の被ダメージを300カットする状態を付与",
-      "cn": "赋予自身受到的伤害减少300的状态",
+      "cn": "付与自身被伤害减免300的状态",
       "tw": "賦予自身受到的傷害減少300的狀態",
       "na": "Reduce damage taken by 300",
       "kr": "자신에게 받는 대미지를 300 감소시키는 상태를 부여"
@@ -77179,7 +77179,7 @@
       "jp": "遺跡を荒らす者",
       "cn": "遗迹破坏者",
       "tw": "遺蹟破壞者",
-      "na": "The One Who Roughs Up Old Ruins",
+      "na": "Raiders of the Lost Tomb",
       "kr": "유적을 도굴하는 자"
     },
     "那須野に謡う EX": {
