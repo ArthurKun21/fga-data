@@ -97804,5 +97804,36 @@
         "detail": "[servantName 506200](キャスター)装備時のみ、自身の宝具威力を30%アップ＆「NPが0%の時、攻撃時のダメージ前に自身の攻撃力を20%アップ(1回)する状態」を付与"
       }
     ]
+  },
+  {
+    "id": 9312760,
+    "collection_no": 2737,
+    "name": "奏章のお正月",
+    "original_name": "奏章のお正月",
+    "type": "servantEquip",
+    "flag": "svtEquipCampaign",
+    "rarity": 4,
+    "cost": 9,
+    "assets": {
+      "chara_graph": {
+        "9312760": "https://static.atlasacademy.io/JP/CharaGraph/9312760/9312760a.png"
+      },
+      "faces": {
+        "9312760": "https://static.atlasacademy.io/JP/Faces/f_93127600.png"
+      },
+      "equip_face": {
+        "9312760": "https://static.atlasacademy.io/JP/EquipFaces/f_93127600.png"
+      }
+    },
+    "atk_max": 100,
+    "hp_max": 100,
+    "skills": [
+      {
+        "id": 995536,
+        "name": "奏章のお正月",
+        "original_name": "奏章のお正月",
+        "detail": "サポートで得られるフレンドポイントが＋10される(重複可能)"
+      }
+    ]
   }
 ]
